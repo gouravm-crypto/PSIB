@@ -1,279 +1,240 @@
-const TEAM_META = {"team": "Post Sale - Inbound", "month": "October 2026", "params": ["ss", "etq", "prob", "sol", "fu", "tag"]};
+const TEAM_META = {"team": "Post Sale - Inbound", "month": "December 2026", "params": ["ss", "etq", "prob", "sol", "fu", "tag"]};
 const AGENTS = {
- "thejab": {
-  "name": "Theja_B",
-  "initials": "TB",
-  "color": "#0d9488",
-  "cq": 92,
-  "audits": 12,
+ "raghuvanshr": {
+  "name": "Raghuvansh_R",
+  "initials": "RR",
+  "color": "#c2410c",
+  "cq": 93,
+  "audits": 25,
   "ncf": 0,
-  "totalErrors": 7,
+  "totalErrors": 15,
   "params": {
-   "ss": 3,
-   "etq": 1,
+   "ss": 9,
+   "etq": 2,
    "prob": 0,
    "sol": 1,
    "fu": 0,
-   "tag": 2
+   "tag": 3
   },
   "aois": [
    {
     "cat": "ss",
     "label": "Soft Skills",
-    "text": "Tone not inviting flagged in 2 of 12 audits, for example on the Return Initiation / Request case (Call). Keep the tone warm and open so the customer feels comfortable asking follow-up questions, especially when they are frustrated."
+    "text": "Flagged in 9 of 25 audits: missed empathy (3), tone not inviting (2), grammar or addressing errors (1). Apologise when an order or refund is delayed, and keep the tone soft even when a transferred call is confusing."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 1 of 12 audits, for example on the Order Tracking / Status case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 3 of 25 audits: tagging missed or wrap timeout (2), incorrect disposition (1). Tag every call before the wrap time ends, and use the refund disposition, not 15 days MB, for refund queries."
    },
    {
     "cat": "etq",
     "label": "Etiquette",
-    "text": "Long hold / delayed chat response flagged in 1 of 12 audits, for example on the Delivery related case (Call). Keep holds under 45 seconds and chat responses prompt. If you need longer, come back and update the customer."
+    "text": "Flagged in 2 of 25 audits: long hold or delayed reply (2). Keep holds under 45 seconds and chat replies prompt, and update the customer if you need longer."
    }
   ],
   "cases": [
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was looking for refund and JC checked and informed that already exchange Order has bene used so the refund cant been doen and post QC the amount will be credited to profile and Cx was not happy with the samd and if in case the Cx needs the amount to be credited to the Cx profile on the same day which cant been done since the order isn in trasit. Cx has used exchamge amount in the Order and teh refund wont be processed . Hold on chat needs to be worked on ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the Order delivery status , probing on call done . Basic apology needed on call foir the delay in delivery . TAT for the delivery informed to Cx."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to delay in delivery Cx wish to have the Order cancelled . Cx wants to have the Order cancelled and JC tried for the Retention . RTO Marked and process informed . TAT for refund . Basic apology needed on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 80,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that the product is to delicate and 9 KT since she wish to return the product . Need more Retention effort on call and Hard copy Certificate will be given for Solitaire but based on diamonds. BOD. Need apology on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order delivery issue . Cx has postponded the Order delivery due to unavailability of the Cx . JC checked and informed the details . JC checked informed the details ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Repair Status , Cx said that the Store has informed the TAT for repair will be 3-4 working days and JC informed the TAT and status of the repair . Over all the call handeling was good ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed SHAYA product and the same has been delivered but the broken is broken . Long Hold and call was disconnected and later JC called the Cx back . FVE informed but Cx was looking for the refund and raised , TAT informed . Delivery details also infomed for an other Order . Apology Missed . Tagging needs to be done in SHAYA QUALITY ISSUE OR PRODUCT QUALITY ISSUE not in 15 Day MB ."
+   },
    {
     "query": "Return Initiation / Request",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx wish to have the Order cancelled and JC checked and cancellation done and amount will be kept in Profile . Cx agreed . TAT informed by JC ."
+    "comment": "Cx wish to return the product since she dont like the clarity of the Diamonds. Cx not received any calls for the pick up . Retention needs to be tried even more better."
    },
    {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx said that his TP has not delivered and the pick up is pending . JC informed that the same will be delivered asap and CX confirm the address is correct and needs the to to be delivered asap and pick up needs to be done asap . JC needs more listening skills since Cx was asking the process of the Product drop in the store and JC needs to owe more empathy since the pick up has been delayed from our end ."
-   },
-   {
-    "query": "Return Initiation / Request",
+    "query": "Refund Status / Delay",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx wish to have the SHAYA Product exchanged , JC checked the reason for the same . Cx feels liek the product is not worth of the amount placed and wish to hav ethe same returned . JC informed that since Cx wish to have te return done in store no KF needs to be raused Online and Store will assit the Cx for teh same . No Retention on call found ."
+    "comment": "Cx said that his Order has been picked up and refund is not yet processed . JC checked and informed the update to the Cx . Tagging needs to be done in refund / Others ad not in 15 days MB ."
    },
    {
     "query": "Order Tracking / Status",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "Order delivery was delayed and Cx is irate and needs to know the delivery status . Address checked nd confirmation received that the address is corrctly by the Cx . TAT of 24-48 hrs given for the delivery . A little more apoliogy on cal needed ."
+    "comment": "Order Status and its getting delayed since Cx is worried and needs the update on the Order delivery . SR raised and its confoirmed hat the Order ha sbeen delivered to the store . Need more empathy on call since its an Gift and the Order was delayed and Cx needs the delivery of the Order to be done asap ."
    },
    {
-    "query": "Delivery related",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted update on her soli ring order, cx was made to repet JC was distracted on the call long hold the call was disconnected & failed to tag the call."
-   },
-   {
-    "query": "Delivery related",
+    "query": "Random Audit",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "cx got multiple update for the delivery of his order. JC assured the delivery will be very next day, asuured the cx to not to worry on the same"
+    "comment": "Good work"
    },
    {
-    "query": "Payment Reversal / General Refund",
+    "query": "Random Audit",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "cx payment was sucessfull however not shoing the app JC assisted the cx confirming the payment. & the order was processed"
+    "comment": "Good work"
    },
    {
-    "query": "Order Cancellation",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer requested to cancel their Shaya order due to a significant dispatch delay on our end. Although the agent pitched an exchange, the irate customer insisted on a money-back refund and declined to wait any longer. need to work on the tone while the cx was irate JC tone sounded heavy"
-   },
-   {
-    "query": "Refund Status / Delay",
+    "query": "Random Audit",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Retention\ncx wanted MB did not want to take any design. JC pitched for exchange as it was not possible refund was requested for the same."
+    "comment": "Good work"
    },
    {
-    "query": "Refund Status / Delay",
+    "query": "Random Audit",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "this order was a gift for some one who is alergic to 9kt product so cx wanted to return the same & requested for refund."
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
    },
    {
     "query": "Delivery related",
     "score": 100,
     "ncf": false,
-    "date": "Call",
-    "comment": "Cx had given store pick up for shaya order by mistake, jc informed to check & get back to the cx. WA Fu is done."
+    "date": "Whatsapp",
+    "comment": "EDD revised"
    },
    {
-    "query": "Refund Status / Delay",
+    "query": "15-Day Exchange",
     "score": 100,
     "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted money back for the silver necklace, timeline was shared with the cx. pitched for retain but the cx denied."
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    1,
-    3,
-    4
-   ],
-   "etq": [
-    4
-   ],
-   "prob": [],
-   "sol": [
-    2
-   ],
-   "fu": [],
-   "tag": [
-    4,
-    7
-   ]
-  }
- },
- "ayeshat": {
-  "name": "Ayesha_T",
-  "initials": "AT",
-  "color": "#db2777",
-  "cq": 91,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 7,
-  "params": {
-   "ss": 4,
-   "etq": 0,
-   "prob": 1,
-   "sol": 0,
-   "fu": 0,
-   "tag": 2
-  },
-  "aois": [
-   {
-    "cat": "tag",
-    "label": "Tagging",
-    "text": "Tagging missed / wrap timeout flagged in 2 of 12 audits, for example on the General Policy Query case (Call). Complete tagging and wrap-up within the wrap time."
+    "date": "Whatsapp",
+    "comment": "cx missed delivery wanted to connect to logestic for delivery"
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 1 of 12 audits, for example on the Order Cancellation case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Long dead air flagged in 1 of 12 audits, for example on the Return Initiation / Request case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Cancellation",
-    "score": 88,
+    "query": "15-Day Exchange",
+    "score": 100,
     "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed an Order and due tpo Family health issue Cx wants the same to be cancelled and proceed with the refund. No Retemtion effort needed since Cx said that its an Family Emerrgency . Refund raised and TAT informed ."
+    "date": "Whatsapp",
+    "comment": "store pick up"
    },
    {
-    "query": "Return Initiation / Request",
-    "score": 75,
+    "query": "15-Day Exchange",
+    "score": 100,
     "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised the return and needs to know the status of the same and JC checked and approved the same and pick up done and refund initiated . JC checked for Retention but Cx needs MB only . Dead air on call needs to be avoided and JC needs to work on the same ."
-   },
-   {
-    "query": "Store Complaint",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has dropped an Product in the store for repair and the same KF was raised by the Store team after some days and the store team and Manager is not behaving properly with the Cx claims that that repair is due to Quality issue and nit satisfied withthe Store handled the case . JC apologized and informed the process of repair . TAT needs to informed a more clear and words like on behalf of store team am seeking paology with you workd more , BOD. Repair process and TAT needs to be a litle more llear on call ."
+    "date": "Whatsapp",
+    "comment": "delayed delivery wanted update on this"
    },
    {
     "query": "General Policy Query",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wants to know regarding the Gift card details and Cx wish to talk with Theja or Nitheesh but since both the JCs was nit available JC checked but not able to find the details and informed that she will be arraning an call back from the Theja and JC called the CX. Tagging missed and need apology and empathy on call ."
-   },
-   {
-    "query": "Order Tracking / Status",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "EDD revised cx wanted it urgently as she was travelling to other city. JC informed that she will raise a ticket to have the sme by 21st"
+    "comment": "failed to dispose the lead"
    },
    {
-    "query": "Refund Status / Delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted update on the refund status of the mangalsutra as the same was processed from our end JC informed the TAT time for credit card &"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted update on her refund, jc said the same is ni her a/c due to CTC amt JC needs to convert it from MB to exchange. JC raised the ticket for exchage"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted update on the 15 day exchage credit balance as cx was not able to see the same JC assited the cx witht the profile balance."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx bought the earring from store & the earring was not suting her so she wanted to have the same returned , JC infomed the same can be exchaged as 15 day full value exchange"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\nCx wanted to exchage & buy something else as the received product was very small. JC pitched for exchage & requested for exchange."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncx requested for moneyback as she felt the product was verythin, wanted moneyback for now& the same was refunded."
-   },
-   {
-    "query": "Tresure chest / POP",
+    "query": "Random Audit",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "customer raised a concern regarding price appreciation on their CTC account following a price increase, noting that their invested amount was not appreciating. The JC is investigating the issue with the team and informed the customer that an update will be provided"
+    "comment": "there was no use in souting at the store team cx called by himself it was not store team"
+   },
+   {
+    "query": "Failed delivery",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed to properly dispose of the interaction; pronunciation and grammar/phrasing need improvement"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted to cancel due to delayed delivery; JC assisted with RTO and MB. AOI:- Explain the complete RTO process clearly when setting it up to reduce repeat callbacks."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order could not be delivered due to an incorrect pincode, and JC advised reordering. Avoid making the customer repeat information—improve active listening."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted to cancel and reorder using a birthday coupon. JC arranged a store callback to assist, needs to be crisp & clear while communicating."
    }
   ],
   "paramCaseMap": {
    "ss": [
-    0,
-    1,
+    2,
     3,
-    11
+    6,
+    9,
+    20,
+    21,
+    22,
+    23,
+    24
    ],
-   "etq": [],
-   "prob": [
-    2
+   "etq": [
+    0,
+    6
    ],
-   "sol": [],
+   "prob": [],
+   "sol": [
+    3
+   ],
    "fu": [],
    "tag": [
-    3,
-    4
+    8,
+    19,
+    21
    ]
   }
  },
@@ -281,119 +242,886 @@ const AGENTS = {
   "name": "Mazia_N",
   "initials": "MN",
   "color": "#0891b2",
-  "cq": 88,
-  "audits": 12,
+  "cq": 92,
+  "audits": 25,
   "ncf": 0,
-  "totalErrors": 11,
+  "totalErrors": 13,
   "params": {
-   "ss": 8,
-   "etq": 1,
-   "prob": 1,
-   "sol": 1,
-   "fu": 0,
+   "ss": 5,
+   "etq": 0,
+   "prob": 3,
+   "sol": 4,
+   "fu": 1,
    "tag": 0
   },
   "aois": [
    {
     "cat": "ss",
     "label": "Soft Skills",
-    "text": "Long dead air flagged in 2 of 12 audits, for example on the Return Initiation / Request case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
+    "text": "Flagged in 5 of 25 audits: missed empathy (3). Acknowledge the inconvenience and apologise in your first line, before giving the status or process."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 1 of 12 audits, for example on the General Policy Query case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 4 of 25 audits: missed retention (2), ownership missing on resolution (1), incomplete information (1). Try harder on retention for returns, and tell the customer upfront when an exchanged order cannot be exchanged again."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missing positive/ownership phrases flagged in 1 of 12 audits, for example on the Return Initiation / Request case (Call). Use ownership phrases such as \"I will personally check this for you\" or \"Let me make sure this gets resolved\" instead of neutral or negative wording."
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 3 of 25 audits: lack of probing (3). Listen closely on reverse pickup calls so the customer does not have to repeat the issue."
    }
   ],
   "cases": [
    {
-    "query": "General Policy Query",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has given an extra product while the pick up was done and Cx needs the same to be returned back and its already delayed . JC checked and informed that the product has been redispatched and will have the Order delivered to the Cx address asap . Cx agreed . Apology on delayed happened needs to be there ."
-   },
-   {
     "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised for return # X-E9BC9472 and pick up is not done . Cx has used LTE amount in the Order and Cx was looking for refund for the Order and JC checked and informed as an exception 15 days exchange has been approved and Cx was fine with teh same and pick up ha sbene raised and TP will be delivered and needs to infor the TAT for the pick up missed . Cx asked regarding the store drop and JC suggested for Online pick up where as the JC needs to inform the Cx that she can visit the store and if she is facing any issues she can let us knaow we can speak with the store team . Dead air needs to be worked on and need empathy on call . BOD ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs to the pick up to be done for the SHAYA Product which is placing the QC issue and the coating has been pealed off . Pikc up needs to be done on or before 4 Pm as per the Cx request and call was disconnected ad JC called the Cx again and cX said that he has received the call from Courier perfor for the pick up . Since the pick up has been initiated no need to check the product details likes pic etc. BOD . Need apology and empathy on the call for the Issue happened with the product with in 2 days ."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 69,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed the Order but the same ha sbeen cancelled and CX needs to know the reason for the same . # K677F82C SHAYA product , No apology and emoathy on call . Due to product quality ossue the product ha sbeen cancelled and New order haa to be placed and RTO raised . Hold needs to be worked on ."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted clarifications witht he order LTE value. JC was muffaled while communicating the details. Need to be more confident & polished while communication"
-   },
-   {
-    "query": "General Policy Query",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know what is the exchage & buyback policy, JC did not know the exchage & buyback policy informed to check &let the cx know. need to improve listerning skills."
-   },
-   {
-    "query": "General Policy Query",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "cx got fake text from CL regarding the delivery, however JC informed this is a tech error the same will be rectified."
+    "comment": "15 Days MB call . Cx needs refund only . JC tried for the Retention but Cx needs only . Cx said that product is having the issue with the size and its too delicate . TAT informed for the refund ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the repair update and JC informed that she has arranged an call back from the store team and Cx was irate on the delay in delivery and not receiving any update . Cx wants the delivery to different location . Need to seek apology for the mess happened."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order delivery status and due to dela in delivery Cx wants the same to be cancelled . RTO Raised . Amount will be added to Cx profile . Need apologydue to delay in delivery the Cx wish to have the Order cancelled ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Return pick up is not done and CX is irate on the same . Cx was calling repeately since the pick is nt done and she is not getting any calls for the pick up . Cx was extreme irate . Store visit was to be checked with the Cx but missed ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund related issue and Cx is kept on call for the same anmd Order is yet to complete QC and JC informed the TAT . Need a little more apology on call ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to delay in Order delivery Cx wants to have the Order cancelled and proceed with refund and JC trie dto convience the Cx but Cx was not fine and needs cancellation only . Refund raised and TAT informed ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that the Order is not picked up and the same is happening for an longer time . JC checked the details . Request was cancelled and JC raised for the new one and informe dthe process and TAT ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 80,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has called us to know the update on the refund delay and as per the tracking and the ticket update the Order has been delivered to MUMBAI FC and confirmation given on 01st Dec abd JC has raised the New pick up also . JC informed that she has raised the New pick up KF and tried reaching the Cx but no response and SMS dropped but needs to update the status of the pick up and refund."
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to have the pcik up of the Order to be done . JC tried for Retention and pick up details informed . Over all the call was fine ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx received an Broken product and Cx was looking for refund . JC needs to Retention more and return raised and KF raissed for 15 days MB . Pick up TAT informed . JC was facing issue in raiisng the pick up and informed that she will raise the pick up asap ."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
    },
    {
     "query": "Refund Status / Delay",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "cx got the cancelled order refund twice of 60000k, So cx reched out for assistance."
+    "comment": "cx order was not delivered Still the cx received text for the product to be picked up"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx order was not delivered Still the cx received text for the product to be picked up"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund was delayed cx wanted assistance abt the same"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Reverse pick up policy was explined to Cx"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order was not processed due to payment failure"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Since the customer wanted to exchange a store order and purchase online, the JC should have clearly informed the customer that the new order cannot be exchanged again. AOI: Proactive policy communication regarding no second exchange on store-to-online exchanges."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's order was delayed and sent back to the factory, with a delay in reverse pickup confirmation causing a refund delay; the JC took the initiative to get the refund completed the very same day. Overall a good call, though the JC needs to stay more active and avoid making the customer repeat information already shared."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer called for assistance because an app technical issue affected the ID proof upload and kept the order from clearing. The agent collected the ID proof via WhatsApp and ensured the order was processed"
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted an exchange due to a longer profile timeline and requested the refund to the source account. Offering assurance to look into it and get the amount added to credit soon could have aided retention, alongside addressing probing gaps when cx is looking to buy & how long is the offer ....."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer reported that reverse pickup wasn't completed after repeating the issue to other agents; the JC showed a lack of understanding that made the customer repeat themselves, lacked probing for the refund reason, and gave an ineffective exchange pitch. AOI: Effective probing for the refund reason, stronger exchange pitch, and better comprehension to avoid repeat questions."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    1,
+    2,
+    4,
+    7,
+    21
+   ],
+   "etq": [],
+   "prob": [
+    3,
+    23,
+    24
+   ],
+   "sol": [
+    3,
+    9,
+    20,
+    24
+   ],
+   "fu": [
+    7
+   ],
+   "tag": []
+  }
+ },
+ "ayeshat": {
+  "name": "Ayesha_T",
+  "initials": "AT",
+  "color": "#db2777",
+  "cq": 91,
+  "audits": 25,
+  "ncf": 0,
+  "totalErrors": 15,
+  "params": {
+   "ss": 7,
+   "etq": 0,
+   "prob": 1,
+   "sol": 6,
+   "fu": 0,
+   "tag": 1
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 7 of 25 audits: missed empathy (3), missing positive or ownership phrases (1), tone not inviting (1). Show more empathy when an order was cancelled because of our delay, and repeat the request back to confirm you understood it."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 6 of 25 audits: incomplete information (3), missed retention (2), ownership missing on resolution (1). Share the refund timeline every time, and make a stronger retention pitch with current offers before processing a return."
+   },
+   {
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 1 of 25 audits: lack of probing (1). Ask the right questions at the start so you understand the full issue before giving a solution."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the delivery of the Order on or before 7 Pm and the CP agreed later he spoked rude and delivery date was postponded to 22nd Dec. Cx was extremely irate and needs the delivery on the same day. Order was delivered on the same days and its was an SHAYA PRODUCT . JC tried reaching the CX but no response , SMS missed to share."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to delay in delivery Cx wish to have the Order cancelled and CP was rude with the Cx . Cx has placed an Order and gifted the Order since the product was an Gift . Need more apology and empathy on call for the mess happened ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has cancelled the Order due to delay in delivery and Cx is looking for placing an New Order . Need empathy on call for the Cancellation and later Cx placed an New Order ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to have the Order cancelled and proceed with the refun to Profile Balance and will make the purchase from Store . Jc cancelled nd added the amount to the profile ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to return the product and wants to know on the pick up part. Cx sid that the product is not looking good and not willing to have the same exchanged. Retention tried ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order but due to wrong size the Order needs to be cancelled and Cx has placed an New order too with the correct size . She needs the refun dto source and its CC TAT will be 10 -12 working days and the same will be viewable by the Cx her next bill cycle. JC was supose to inform all the details ."
+   },
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 100,
+    "ncf": false,
+    "date": "",
+    "comment": "Order delivery issue and Cx needs the update on the same . JC informed the Order will be delayed in delivery and later uodated in the SR ticket that the Order will be delivered soon ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order has been picked up and the same is not updated in the app . Cx needs to know regarding the refund update . JC checked and informed the EDD for the refund and updated status of the pick up also."
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to have the pick up of the product and the pick u8p has been cancelled by the Cx and Cx claimed that the product over coating is peeled off and JC checked for the images for the same over the WA ad Cx shared the same and JC has raised another 15 days exchange . No empathy on call . POst the amount is getting added to the CX Profile JC was suppose to inform the process . BOD ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cancellation Call # MFE84864 Order needs to be marked as RTO and Cx needs refund so that he will be placing an New Order . Cx was looking for refund and KF raised informed Cx no Retention found and its an RTO Marked Order . TAT needs to geiven more clear and its takes 7-10 workong atleast for refund . Need more retention efforts on call and no apology for Cancellation ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good work"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good work"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good work"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good work"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to improve retention pitch need to be more polished while trying to retain cx. pitch offers."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Listening and understanding skills. The customer requested a cancellation and did not receive assistance for it, as the agent missed the intent on the first attempt. Confirm the customer's core request early, paraphrase to verify understanding, and provide clear next steps."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx wanted to change the adress as he have selected wrong adress by mistake."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx requested to cancel cancellation request which JC JC assisted her with"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Avoid Grammatical mistakes."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed to check on the tickets"
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "repair status call JC assisted the cx with the required details."
+   },
+   {
+    "query": "Digi Gold",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Customer wanted to cancel, reorder, and mark RTO; the JC explained the process, but it wasn't crisp and clear and showed a gap in listening/understanding skills. AOI: Listening/understanding skills and crisp, clear communication."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 70,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Customer wanted to return an order to buy from the store after her online order auto-cancelled due to a tech issue. The JC helped place a new order (which was delivered), attempted a callback, and assisted with the refund—noting the JC couldn't raise it since the customer had already initiated it and only needed to approve it. AOI: Check for reverse pick up & approve hrere cx was worried as her pick was not approved."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    1,
+    2,
+    8,
+    9,
+    16,
+    23,
+    24
+   ],
+   "etq": [],
+   "prob": [
+    9
+   ],
+   "sol": [
+    5,
+    8,
+    9,
+    15,
+    20,
+    24
+   ],
+   "fu": [],
+   "tag": [
+    22
+   ]
+  }
+ },
+ "thejab": {
+  "name": "Theja_B",
+  "initials": "TB",
+  "color": "#0d9488",
+  "cq": 90,
+  "audits": 25,
+  "ncf": 0,
+  "totalErrors": 15,
+  "params": {
+   "ss": 11,
+   "etq": 0,
+   "prob": 0,
+   "sol": 2,
+   "fu": 0,
+   "tag": 2
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 11 of 25 audits: tone not inviting (8), missed empathy (3), dead air (1). Tone is your one big gap. Let the customer finish, keep some energy in your voice, and avoid sounding sarcastic or flat."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 2 of 25 audits: ownership missing on resolution (1), missed retention (1). Raise the ticket or request yourself, and stay on it until the customer has a clear answer."
+   },
+   {
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 2 of 25 audits: tagging missed or wrap timeout (2). Tag every call before the wrap time ends."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Lifetime Buyback (LTB)",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to have the product returned back since Cx didnt liked the product and its an exchange Order already . JC informed on LTE & LTB process since its an exchange Order already . Approx value informed . Language switching needs to be avoided. Tagging Missed ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the Pick up to be done at the earlist and wish to have the product dropped in the store but the same cant been done since Online pick up kF has been raised and the same needs to be cancelled and JC informed the details and Cx agreed to wait for the pick up. Over all the call was fine and need an little more empathy on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was not able to place the New Order using the Profile Balance , Cx wants to have an another product to be returned and post that planning for the New Purchase but the Order is purchased in the month of August and the same cant been returned and JC informed the same . Tagging Missed ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was looking for refund and JC checked and informed that already exchange Order has bene used so the refund cant been doen and post QC the amount will be credited to profile and Cx was not happy with the samd and if in case the Cx needs the amount to be credited to the Cx profile on the same day which cant been done since the order isn in trasit. JC tone and modulation needs to be worked on ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 71,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is irate and needs the call to be transfered to SENIOR . JC informed the details of the Order delivery to the Cx and Order was delivered on the same day. Cx was absuive on cal since the call was disconnected ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Pick up is getting delayed and Cx needs to know the status of the same . SV informed and Cx was not fine withe same it seems and TAT informed for refund also . Tone needs to be more improved. Reason needs to be checked for return and no Retention effort on call . Need apology on call for the mess."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order has bene placed and one was failed and other was on process Cx needs to status of the same . JC chcked and infomed the Order status ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that product is not looking goo with her and wish to return the product and JC tried for Retention but Cx needs refund only . Return KF raised and TAT informed . Refund TAT needs to be informed ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has returned the product and due to size issue the product Cx was looking for another size but the price is a little high and Cx needs refund to source and jC tried for Retetntion. Refund not yet raised. Serice Team was suppose to convert the 15 days exchange to MB but instead did the wrong conversuon . Later SR raised and refund raised ."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "SHAYA order placed an Cx needs to make the corrections in the Order message updated . JC shared the WA ad asked the Cx to share the message and the same was upated ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 83,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call, please try to use better phrases while communicating and be happy a bit. The call sounded like JC needed a break."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Delivery related",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "repair charges"
    },
    {
     "query": "Delivery related",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "cx got wrong order delivered so wanted to have the same returned, JC requested for image to have the issue rectified. ticket raised for this issue to adress the cx concern"
+    "comment": "store pick up"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "store pick up"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Lack of probing do not be very solution orianted hear out the cx, sounded monotonus on the call."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "provide clear information to cx do not disconnect the call in the end give clear & polished info to cx."
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Let the customer finish speaking without interrupting or overlapping, avoid sarcasm, and keep your tone inviting for queries."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Sounded low-energy and flat on the call with a lack of enthusiasm; keep your tone and manner more inviting for queries."
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's order was delayed and showed \"out for delivery\" for a long time without being delivered, leaving the customer irate; the JC handled it well"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's order was not delivered, leaving the customer highly irate while sharing an alternate number, fake update was shared by blue dart"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order faced a logistics delay; the JC suggested alternative delivery options, convinced the customer regarding the delay, and arranged delivery within 2 days"
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    15,
+    18,
+    19,
+    20,
+    21
+   ],
+   "etq": [],
+   "prob": [],
+   "sol": [
+    3,
+    7
+   ],
+   "fu": [],
+   "tag": [
+    0,
+    2
+   ]
+  }
+ },
+ "shoaibs": {
+  "name": "Shoaib_S",
+  "initials": "SS",
+  "color": "#4f46e5",
+  "cq": 90,
+  "audits": 20,
+  "ncf": 0,
+  "totalErrors": 16,
+  "params": {
+   "ss": 7,
+   "etq": 2,
+   "prob": 1,
+   "sol": 3,
+   "fu": 0,
+   "tag": 3
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 7 of 20 audits: missed empathy (4), monotonous delivery (2), tone not inviting (1). A very strong recovery month. Next step: apologise for delivery delays early in the call and keep your explanation crisp."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 3 of 20 audits: missed retention (2), ownership missing on resolution (1). Find out why the customer is cancelling or returning, then pitch an exchange or a suitable offer before processing it."
+   },
+   {
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 3 of 20 audits: tagging missed or wrap timeout (3). Tag every call before the wrap time ends."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Delay in delivery of the Order . Cx said that he will be viisting the FC for the Order delivery but the JC was suppose to denie the same the same cant been done . Hold needs to be worked on . Need apology on call . Ordrer was delivered on the ame day ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to know the Order status and the same is already delayed in delivery. JC infomed the details and Cx shared the updated PINCODE and the same was updated . Need apology for the delay happened in redispatch and delivery.."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that 4 Products has been picked up and the refund is nt received , Cx needs the refund update and jC checked and raised the KF and informed the upfate with the CX . Hold on call to be worked on and TAT needs to be informed o be credited to Cx profile since POP has been used in the Order ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised an return and the same is not happening and Cx visited the store but the same is getting delayed . New Pick up KF ha sbeen raiised and informed Cx . Need to check tne reason for the return and no Retention effort on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order is getting delivered to Cx office no and its an Cx Office address and the Courier Partner is not getting delivered and Cx has received the SMS for the same but finally the Order was delivered on the same day . Cx was looking for Cancellation and JC informed the RTO Process but the JC was suppose to check for the delivery status and assist the Cx . No apology or empathy on call . Cx needs Sernior call back and call was transfered to Mr. Asrar."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call, but avoid interrupting. BOD since the call was very good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
    },
    {
     "query": "Delivery related",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted to return the barcelet as she did not like the order, JC pitched for profile bal cx denied & requested for MB. JC needs to improve the probing to understand the actual reason for return & pitch Retention accordingly."
+    "comment": "failed to dispose the lead"
    },
    {
     "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Exchange policy shared."
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Exchange"
+   },
+   {
+    "query": "Refund Status / Delay",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "customer ordered two Nazaria items; one was scheduled for delivery on October 4th and the other on October 6th. Due to the delivery delay on the first item, the customer reached out to inbound support (IB). Both orders were delivered on the evening of October 6th. During the call, the JC muted the line instead of placing the customer on hold, leaving the customer feeling unattended while seeking updates."
+    "comment": "Be crisp & clear"
    },
    {
-    "query": "Tresure chest / POP",
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Aim for more polished, clear communication when sharing details, and avoid overlooking customer clarity."
+   },
+   {
+    "query": "Refund Status / Delay",
     "score": 88,
     "ncf": false,
-    "date": "Whatsapp",
-    "comment": "customer inquired about the CTC payment and refund policy. The JC sounded monotonous during the interaction and unnecessarily apologized multiple times.\""
+    "date": "Call",
+    "comment": "Aim for more polished, clear communication when sharing details, and avoid overlooking customer clarity."
+   },
+   {
+    "query": "Credit Balance",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx wanted to know abt the credit bal JC assisted the cx with the details."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose & need to improve retention pitch"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "new refund request was not raised"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "all info shared"
    }
   ],
   "paramCaseMap": {
@@ -401,20 +1129,508 @@ const AGENTS = {
     0,
     1,
     2,
-    3,
     4,
-    5,
-    10,
-    11
+    13,
+    14,
+    15
    ],
    "etq": [
-    3
+    0,
+    2
    ],
    "prob": [
-    1
+    3
    ],
    "sol": [
-    9
+    3,
+    17,
+    18
+   ],
+   "fu": [],
+   "tag": [
+    10,
+    14,
+    17
+   ]
+  }
+ },
+ "preetys": {
+  "name": "Preety_S",
+  "initials": "PS",
+  "color": "#65a30d",
+  "cq": 89,
+  "audits": 25,
+  "ncf": 0,
+  "totalErrors": 19,
+  "params": {
+   "ss": 7,
+   "etq": 1,
+   "prob": 3,
+   "sol": 6,
+   "fu": 0,
+   "tag": 2
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 7 of 25 audits: missed empathy (5), monotonous delivery (2). Apologise first on returns and delayed refunds, and avoid a flat tone."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 6 of 25 audits: ownership missing on resolution (4), incomplete information (2). Log the ticket and complete the callback you promised, as both were missed on refund and Shaya order cases."
+   },
+   {
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 3 of 25 audits: lack of probing (2), OneView not checked (1). Ask the right questions at the start so you understand the full issue before giving a solution."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order and the same was cancelled due to QC issue (SHAYA) and Cx was looking for the same SKU nd JC informed that teh same SKU is not available right ow and if the Cx is okay with she ca go a head and place the Order and call was transfered to Pre same . Need apology on call since the CX was looking for an product and the sane is facing issue and cant be delivered . Later on Adeeb has spoken with the Cx and New Order has been placed . Checked on the same and the SKU was not available in the WS, BOD."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is not able to raise the return for 15 days MB , Due to size issue and Retention tried but Cx reufnd only. TAT informed ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order and now the same SKU price is getting lower and due to price drop Cx wants to have the same cancelled and place an New Order . Order has been dispatched and needs to be RTO JC informed the details with the Cx and TAT informed ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to have the Order returned and JC checked the details . JC checked for the return reason and Cx didnt liked with the product . Retention picked up but Cx needs refund . Need apology on call ."
+   },
+   {
+    "query": "Digi Gold Sell-back (Withdrawal)",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that from his Bnak Account Rs. 500 / - is getting debited and its for E GOLD . Checked for the source of the Payment . Need basic apology on call since Cx was not aware of the same . Need to share info like the Cx might be activated the auto pay in YONO App that why the Payment is getting deboted . Tagging to be done in Void Spam."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to know the Order status . # X-UC8949D8 . Fake update by the Courier person . Cx is irrate and needs the Order delivery asap . Cx needs the AWB for the same and JC checked nd informed the details and later the call was disconnected JC called the Cx but no response. SR raised and finally the Order was delivered on 08th Dec."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that she has raised an return but the same product has been delivered and wish to retur the same and she has placed an New order where as she needs the Order delivery to be done . Over all the JC handeled the call well ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 63,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Cx said that the pick up for the Order has been done already and the refund has not received yet . JC was suppose ti check the details correctly because the refund was not processed since the KF was closed and later Cx called us and Mr. Sadiq raised the request and refund on process . Lack of probing on One View , lack of ownership and need apology on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised an issue bec the Delivery of the Order for GC and SC and JC checked and informed the update on the Order delivery . JC was suppose to mention in the ticket and need to check with teh Cx on Premises restrictions if any since teh same was updated in the last SR . B0D ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 71,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know the Order status . Courier Issue and JC checked fornthe phone no but the same was wrongly updated and OTP was shared and JC raised teh back end ticket for the same . JC was suppose to raise RTO a nd redispatch but instead JC raised for 15 days exchange which is wrong . BOD."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "points query"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "points query"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "refund completed from caratlane But not reflecting in cx A/c"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Random Audit",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed to probe early on whether the product was picked up—forcing the customer to mention it near the end—and missed taking ownership or doing following up."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's refund was initiated and credited to the wrong account. JC committed to checking the issue and calling back within 24 hours, which was not done. Needs stronger ownership and resolution as a senior JC."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 94,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer placed an order by mistake and requested assistance. JC informed the customer that the order would be auto-cancelled as no payment done Failed to dispose the call"
+   },
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "AOI: No support tickets were logged as promised\nOrder delivery failed due to a product mismatch and returned to origin (RTO). JC advised the customer that a replacement/new order will be placed once the item reaches the factory."
+   },
+   {
+    "query": "Tresure chest / POP",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer tried making a payment on CTC, but the JC stated payment wasn't received despite the customer believing it was deducted; initially told to check with the bank later, and on a follow-up call was asked to share a bank statement to check. no timeline to get back to cx was shared nor oneview communication was found."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    0,
+    3,
+    4,
+    7,
+    8,
+    21,
+    23
+   ],
+   "etq": [
+    19
+   ],
+   "prob": [
+    4,
+    7,
+    8
+   ],
+   "sol": [
+    7,
+    9,
+    20,
+    21,
+    23,
+    24
+   ],
+   "fu": [],
+   "tag": [
+    4,
+    22
+   ]
+  }
+ },
+ "sadiqbashai": {
+  "name": "Sadiqbasha_I",
+  "initials": "SI",
+  "color": "#7c3aed",
+  "cq": 89,
+  "audits": 25,
+  "ncf": 0,
+  "totalErrors": 17,
+  "params": {
+   "ss": 10,
+   "etq": 0,
+   "prob": 1,
+   "sol": 6,
+   "fu": 0,
+   "tag": 0
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 10 of 25 audits: missed empathy (5), tone not inviting (3), monotonous delivery (1). Lead with an apology for delays, and avoid fillers so you sound more confident."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 6 of 25 audits: ownership missing on resolution (2), missed retention (2), incomplete information (1). Try retention on every return, and check the request details early so a wrong request is not missed."
+   },
+   {
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 1 of 25 audits: lack of probing (1). Ask the right questions at the start so you understand the full issue before giving a solution."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 67,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is irate and needs the call to be transfered to SENIOR . JC infomed to Sadiq to call the Cx but the Cx called back to IB and Mr. Theja spoke with the Cx.."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "SHAYA Product and Cx didnt liked the product and Cx needs 15 days MB . # JDCF94BB , need more Listening skills. No Retention effort on call BOD , Cx said that she is not looking for any purchases now. Refund TAT needs to be informed , BOD ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is not fine with the product that is delivered and she needs to have the product returned . Lock issue. Need positive phrases on call . JC raised the pick up and need more Retention effort on call ."
+   },
+   {
+    "query": "Digi Gold Sell-back (Withdrawal)",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Over all a fine call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 43,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to know the Order status and he has raised an 15 days exchange and the same has to be cancelled and JC informed the process of RTO and the sane has been dispatched and now the sane needs to be RTO . Internal words to be avoided . Need vaoid probing Cx has used POP and MB cant been done . Cx said that if the Order is not getting delivered then he will go with 15 days JC said tyat the same ca n been done but POP is used in the Payment and Cx said that he is getting married wishes needs to be done . Need apolohy an dpositive phrases on call and BOD Order delivered ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Repair status , JC checked and informed the TAT for the Product delivery post repair ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that there is an price difference in the product and the same has been placed from Store . Cx needs to get the product for the Current rate price since the price ofthe product is reduced . 15 days exchange infomred . JC needs to owe an empathy on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has updated the wrong phone no in the Order and the same is updated Cancelled in the CL app . Cx needs to know the upate on the same. Cx was asking for the refund or redisapch and the JC has initiated refund of the same . RTO has been initiated JC was suppose to infrorm the reason if in case we are not able to raise the redispatch and also needs to inform the TAT for the refund. Need more probing and Rention needs to be checked ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx have the issue iwth the return pick up . Cx said that the pick has neen done nd the refund is not yet processed and Cx is extreme irrate and needs the refund to be processed asap. Call was disconnected and JC called the Cx again but the CX said that proceed with the refund and disconnected the call ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund delayed . RTO order and pending for QC . Need apology on call and rest details informed the Cx ."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work, ss could be better."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Exchange request"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "EDD revised"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund was delayed due to a QC lag and an incorrect request that the agent initially missed; they later checked, spoke with the customer, and resolved the query"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx ICICI A/c bank refund was failed, & cx reched out to us months later, The refund was reversed back to caratlane Cx was very I rate."
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx order did not get through so cx was worried & wanted to get the refund quickly. \navoid fillers need to be more confident"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx order did not get through so cx was worried & wanted to get the refund quickly. \navoid fillers need to be more confident"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose the lead"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "assisted well"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx amount was not refunded while JC was communicating things Cx disconnected the call."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx amount was not refunded while JC was communicating things Cx disconnected the call."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    17,
+    19,
+    20,
+    24
+   ],
+   "etq": [],
+   "prob": [
+    4
+   ],
+   "sol": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    17
    ],
    "fu": [],
    "tag": []
@@ -424,1284 +1640,242 @@ const AGENTS = {
   "name": "Mohammadsalman_S",
   "initials": "MS",
   "color": "#b8860b",
-  "cq": 87,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 9,
-  "params": {
-   "ss": 4,
-   "etq": 2,
-   "prob": 1,
-   "sol": 1,
-   "fu": 0,
-   "tag": 1
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Long dead air flagged in 1 of 12 audits, for example on the Order Cancellation case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "CSAT not pitched flagged in 1 of 12 audits, for example on the Order Cancellation case (Call). Once the query is resolved, pitch for CSAT feedback before closing."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Interrupting the customer flagged in 1 of 12 audits, for example on the Return Initiation / Request case (Call). Let the customer finish, and let an irate customer vent, before responding. Interrupting makes them repeat themselves and escalates frustration."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Cancellation",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to have the Order cancelled due to delay in delivery of the Order # X-ND4271EE , Dead Air on call . Cx said that she will visit the store and placed the New Order using profile balance . New Order placed from Online C SAT Missed ., BOD. No apology on call ."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to have the product returned since the same is not suiting her . Store team is dening the same it seems . SHAYA Product . Retehtion tried but Cx needs MB only and JC needs to avoide repeated statement with the Cx . BOD ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised an 15 days MB and JC tried for Retention but Cx needs MB only and JC informed the process and TAT for refund . Interption on call needs to be avoided . Cx said that product is not getting suited for the Cx ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "15 days MB call ad JC tried for Retention but Cx needs MB only and KF approved and TAT for refund informed . Need to use more positive phrases on call."
-   },
-   {
-    "query": "Negative Sentiment",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order edd was missed cx wanted an update JC assited the cx witht he same."
-   },
-   {
-    "query": "Negative Sentiment",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Do not forget to dispose the calls"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 94,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx wanted to return the earring as she was not satisfied with the product JC assisted the cx with the ne return request . JC pitched for exchage cx denied the same."
-   },
-   {
-    "query": "Order Cancellation",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to cancel MTO order JC informed the same will not be possible as its MTO order, hence suggested to take delivery &cx asked if she can return the order JC confirmed the same."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer had to travel 150 km to collect the order from the logistics hub. Since the intended purpose for the item had passed, he requested a return. The JC improperly probed by asking the customer to visit a store instead of addressing the return. Additionally, the JC unnecessarily asked him to call back, despite asking the cx to send photos for follow up via WhatsApp.\""
-   },
-   {
-    "query": "Delivery related",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer was dissatisfied due to a lack of advance delivery notification, as she was unavailable to receive the package. The delivery executive offered to leave the order with security, which the customer declined. The JC resolved the concern by scheduling a redelivery for the following day."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx tamper proof was tampered So cx was worried, New request was raised & Solution as provided to cx"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncustomer requested to return a Shaya jewellery item due to a sizing issue, noting that it was too small. The JC should have delivered a tailored exchange pitch offering a larger size to retain the customer. A generic exchange pitch is ineffective; communication needs to be more clear, crisp, and persuasive"
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    2,
-    3,
-    11
-   ],
-   "etq": [
-    0,
-    6
-   ],
-   "prob": [
-    8
-   ],
-   "sol": [
-    8
-   ],
-   "fu": [],
-   "tag": [
-    5
-   ]
-  }
- },
- "sadiqbashai": {
-  "name": "Sadiqbasha_I",
-  "initials": "SI",
-  "color": "#7c3aed",
-  "cq": 87,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 9,
-  "params": {
-   "ss": 6,
-   "etq": 2,
-   "prob": 0,
-   "sol": 1,
-   "fu": 0,
-   "tag": 0
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Grammar / addressing errors flagged in 2 of 12 audits, for example on the General Policy Query case (Call). Re-read before you send. Check the customer's name, spelling and sentence structure, because one small slip makes the whole reply look careless."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Interrupting the customer flagged in 1 of 12 audits, for example on the Refund Status / Delay case (Call). Let the customer finish, and let an irate customer vent, before responding. Interrupting makes them repeat themselves and escalates frustration."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missing positive/ownership phrases flagged in 1 of 12 audits, for example on the Order Cancellation case (Call). Use ownership phrases such as \"I will personally check this for you\" or \"Let me make sure this gets resolved\" instead of neutral or negative wording."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Refund Status / Delay",
-    "score": 67,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wants to know the return status , # TF797455 , QC was pending and later on the same was done . Cx was irate on the delay in refund . Intereption neecs to be avoided . TAT informed ."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs to know the refund of the Order . QC is pending and JC informed the detaila and TAT for the refund has been informed . SR has been raied for the QC check ."
-   },
-   {
-    "query": "Order Cancellation",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Due to delay in delivery Cx wants to have the product to be cancelled . Cx wants to cancel the Order and add the amount to be added to his profle since its an Anniversary gift . Order was cancelled and New order was placed from the profile balance from Store . Need to owe apology and empathy on call and misse dto wish the Cx on his Anniversary."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised 15 days MB for the products , JC tried for Retention and Cx was looking for SHAYA Styore for dropping the store . Cx needs refund only pick up raised and TAT informed . Retention needs to be done more better . Hold time needs to be worked on . For SHAYA product there wont be any TP delivered . BOD ."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "MB delay from cx, pick up confirmation was not given so that the mb could be processed."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to exchage the purchase done from ctc plan as there r better offer excenging the same wanted to buy something with higher value. do not keep the cx on the same line for any exceptional discussion."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was not delivered by logestic false update was shared so cx reched out for delivery."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx wanted to return the diamond ring as the product had size issue & cx did not like the look in the finger, JC pithed for exchage however cx denied"
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "(EDD) for the customer's Shaya order was missed, causing significant frustration. Since delivery was no longer viable, the JC processed a refund. However, the JC inappropriately asked the customer why the delivery failed. Agents must focus on providing solutions rather than asking customers to explain delivery failures, as customers call us to resolve these issues."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx shaya order was delayed & the logestic have given false update cx was waiting for the product as this was birthday gift, cx wanted refund as she did not want to wait any further."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer was agitated due to a severe delivery delay. The JC needs to improve their active listening skills, as they repeatedly asked the customer for her registered mobile number. Although the JC informed the customer that a redispatch had been initiated, the customer remained dissatisfied because logistics claimed they could not locate the address. however was satisfied witht he JC assistance."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer wanted to return a Shaya jewellery item because the return option was not visible on the portal/app. The JC assisted with the request; however, they need to slow down their speaking pace and demonstrate better active listening skills during customer interactions check well before commeting anything."
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    2,
-    5,
-    8,
-    10,
-    11
-   ],
-   "etq": [
-    2,
-    3
-   ],
-   "prob": [],
-   "sol": [
-    3
-   ],
-   "fu": [],
-   "tag": []
-  }
- },
- "adeebh": {
-  "name": "Adeeb_H",
-  "initials": "AH",
-  "color": "#9333ea",
-  "cq": 87,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 10,
-  "params": {
-   "ss": 3,
-   "etq": 2,
-   "prob": 2,
-   "sol": 2,
-   "fu": 0,
-   "tag": 1
-  },
-  "aois": [
-   {
-    "cat": "prob",
-    "label": "Probing",
-    "text": "Irrelevant or insufficient probing flagged in 2 of 12 audits, for example on the Return Initiation / Request case (Call). Probe with purpose: ask the questions that confirm the order, the exact concern and what the customer expects before giving a resolution."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Tone not inviting flagged in 1 of 12 audits, for example on the Order Tracking / Status case (Call). Keep the tone warm and open so the customer feels comfortable asking follow-up questions, especially when they are frustrated."
-   },
-   {
-    "cat": "etq",
-    "label": "Etiquette",
-    "text": "Preferred language not used flagged in 1 of 12 audits, for example on the Delivery related case (Call). Switch to the customer's preferred language as soon as they indicate it."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to return the SHAYA Products but the same is not getting update from the App . Reason checked for the return by JC , JC checked for Retention but Cx needs MB and pick up raised and refund processed . Cx said that he will plan purchase for Diwali PB needs to be suggested , BOD ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed an Return for the Order # VCD3F955 and TO has been dispatched but the same is not delivered due Incomplete address and CX needs the Order to be picked up asap . JC informed that he will make sure the TO delivery asap and will have the pick up done . Need positive phrases on call and need to check for Retention .BOD ."
-   },
-   {
-    "query": "Store Complaint",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to have the product returned , JC checked for the reason and Cx wish to have the product returned and wsh to purchase from Other Brand . Store Order since Exchange only can been done JC informed the details . Cx said that she will be visiting the store . JC was suppose to check with teh Cx that what went wrong with the product since Cx wants to go with another Brand."
-   },
-   {
-    "query": "Repair Status / Logistics",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx said that she has already done with the repair of the product and again the Diamond of the product is getting fallen . No apology and empathy on call . JC Informed the Cx to have the product dropped in to the store so that the product can been checked and Cx was not fine with paying the charges. JC informed thar the team will call the Cx on the repair charges update . Instead JCneeds toi inform the Cx that pos dropping the product in the store the repair team orOB team will be calling the Cx for confirmaing the charges if any and out team will check and inform you accordingly . C SAT BOD."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx wanted to return & buy the same product under 15 day exchage due to offer update. As per the new update cx cannot buy same product or do offer match. JC was not aware of the same. incorrect info shared for store call back."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know order update for the payment, JC was overlaping & over powering the cx allow the cx to finish the convo"
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was delayed by logestic as she was not abailable to take calls on 10th later till 13th the delivery was not attempted. JC informed cx the order will be delivered by 14 to cx."
-   },
-   {
-    "query": "Reverse pick up / delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer was unavailable for the return pickup and requested a pickup in a different city. The JC assisted by advising that the item could be dropped at any nearby store in any city. However, there was miscommunication at the beginning of the call due to poor listening skills. The JC needs to stay attentive on calls to avoid distracting or frustrating the customer."
-   },
-   {
-    "query": "Reverse pick up / delay",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer expressed dissatisfaction witht he delivery of her product she felt the product was used, As she had meeting she wanted the pick up to happen between 12-2 pm.The same was requested by the agent as per the cx request."
-   },
-   {
-    "query": "Delivery related",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer called seeking an update on a severely delayed order. Although the JC provided the update, they continued speaking in Hindi despite the customer communicating in English. This caused offense, leading the customer to disconnect the call prematurely. should have taged as delay complaint."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncx requested for moneyback. could improve thr retention pitch. did not check for reason for refund."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncx requested for moneyback as her adress did not have return pick up services, she said that she was assured that the pick up will be done for her adress incase of return."
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    1,
-    3,
-    5
-   ],
-   "etq": [
-    9,
-    11
-   ],
-   "prob": [
-    1,
-    2
-   ],
-   "sol": [
-    4,
-    10
-   ],
-   "fu": [],
-   "tag": [
-    9
-   ]
-  }
- },
- "asrarahmedp": {
-  "name": "Asrarahmed_P",
-  "initials": "AP",
-  "color": "#ea580c",
-  "cq": 86,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 9,
+  "cq": 89,
+  "audits": 25,
+  "ncf": 1,
+  "totalErrors": 14,
   "params": {
    "ss": 6,
    "etq": 0,
-   "prob": 0,
-   "sol": 2,
+   "prob": 1,
+   "sol": 5,
    "fu": 1,
-   "tag": 0
+   "tag": 1
   },
   "aois": [
    {
     "cat": "ss",
     "label": "Soft Skills",
-    "text": "Missed empathy flagged in 2 of 12 audits, for example on the Digi Gold Sell-back (Withdrawal) case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
+    "text": "Flagged in 6 of 25 audits: missed empathy (4), tone not inviting (1). Acknowledge the inconvenience and apologise in your first line, before giving the status or process."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Monotonous or dragging delivery flagged in 2 of 12 audits, for example on the Delivery related case (Call). Bring energy and variation into your voice. A flat or dragging delivery reads as disinterest even when the resolution is right."
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 5 of 25 audits: ownership missing on resolution (4), missed retention (2). Check quality complaints such as tarnish fully, and give a clear answer on pending requests."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Tone not inviting flagged in 1 of 12 audits, for example on the Shaya Order Status / Tracking case (Call). Keep the tone warm and open so the customer feels comfortable asking follow-up questions, especially when they are frustrated."
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 1 of 25 audits: lack of probing (1). Ask the right questions at the start so you understand the full issue before giving a solution."
+   },
+   {
+    "cat": "fu",
+    "label": "Follow Up",
+    "text": "Flagged in 1 of 25 audits: promised message not sent (1). This was the NCF: the customer asked for an email confirmation on a Shaya order and it was not sent. Send every promised email before you close the case."
    }
   ],
   "cases": [
    {
-    "query": "Digi Gold Sell-back (Withdrawal)",
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was looking for refund and JC checked and informed that already exchange Order has bene used so the refund cant been doen and post QC the amount will be credited to profile and Cx was not happy with the samd and if in case the Cx needs the amount to be credited to the Cx profile on the same day which cant been done since the order isn in trasit. Cx has used exchamge amount in the Order and teh refund wont be processed . JC informed the Cx that the refund can be proceesed to Cx profile only."
+   },
+   {
+    "query": "Return Initiation / Request",
     "score": 70,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx wish to resell the Digi Gold purchased , It seems that Cx has purchased from Phone Pe and JC informed to check the details with PP CC so that they can asssit the Cx . JC informed that he will be sharing the no of the Phone Pe Cx service with the Cx but missed to share SMS . Need apology on call ."
+    "comment": "Cx saod that she has not received any call for the return pick up for SHAYA product . Cx dont liked the product . SV informed . Need more retention effort on call . Pick up time line not to be informed its based on the CP availability."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Pick up related issue and the same is not getting picked up . Store visit informed . Cx said that she will viist the store and no one was informed and Cx might go with refund or exchange . Need a little more Retention effort . BOD."
    },
    {
     "query": "Shaya Order Status / Tracking",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "SHAYA Order delivery issue , # JDCB0369 , OFD . JC raised the SR ofr the faster delivery . JC needs to be a littke more ative on call , BOD."
+    "comment": "Cx wish to have the Order cancelled and proceed with the refund and product , Cx said that the product is not suiting her and Retention tried by the JC but Cx needs refund only . Process and TAT informed ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order Status call ., Cx was asking for the CP ph no but teh same is nt with us and JC informed the CP iwll be calling the Cx before delivery ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order in November and the same is cancelled now needs update on the refund . On checking the details the Order ha sben marked RTO , JC checked and informed the upate . JC informed redispatch but the Cx needs refund ont and Retention tried butt Cx was irate and refund raised . TAT informed ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order was suppose to be delivered but the same is gettin cancelled as update but Cx claims that he has not initiated any cancellation ad needs the Order to be delivered asap . An apology needed for the mess happened."
    },
    {
     "query": "Shaya Order Status / Tracking",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Due to delay in delivery in Order delivery Cx wants the same to be cancelled and JC raised for the RTO . Tone needs to be a little more louder and active ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 50,
-    "ncf": false,
-    "date": "Call",
-    "comment": "#C993C786 Cx has raised for 15 days MB for the Order. JC informed that the pick up has been failed since the PINCODE is not servicable and Cx needs to sent the Parcel to the MUMBAI address and JC informed that he will be sharing the details in the WA . No empathy and apology on call .No Retention effort on call ."
-   },
-   {
-    "query": "Repair Quality / Process Issue",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to return the cain as it was very tight on her neck JC assited the cx witht he details & suggested visiting the store."
-   },
-   {
-    "query": "Repair Quality / Process Issue",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx had query related to repair charges,as she was informed of some mg of gold getting added & however upon delivery cx found there was less weight."
-   },
-   {
-    "query": "Payment Reversal / General Refund",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx payment did not go through so cx wanted to know an update. Jc infomed the cx to reorder the same."
-   },
-   {
-    "query": "15-Day Exchange",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx wanted to exchange due to size issue, Jc assisted the cx with the exchage request."
-   },
-   {
-    "query": "Delivery related",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know the order status & JC was very monotonus, . Need to be more polished"
-   },
-   {
-    "query": "Delivery related",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know the order status & JC was very monotonus, also please do not repet same info wht cx can see in the website. Need to be more polished"
-   },
-   {
-    "query": "General Policy Query",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know if he can get the price match done due to the offer, JC explined the process promptly and cx was ok with the same."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncx wanted moneyback for store purchase, cx informed that she was miss guided JC informed promptly that we do not have this policy. However JC should also hearout cx"
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    2,
-    3,
-    8,
-    9,
-    11
-   ],
-   "etq": [],
-   "prob": [],
-   "sol": [
-    0,
-    3
-   ],
-   "fu": [
-    0
-   ],
-   "tag": []
-  }
- },
- "nitheeshr": {
-  "name": "Nitheesh_R",
-  "initials": "NR",
-  "color": "#2563eb",
-  "cq": 86,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 9,
-  "params": {
-   "ss": 6,
-   "etq": 1,
-   "prob": 1,
-   "sol": 0,
-   "fu": 0,
-   "tag": 1
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Interrupting the customer flagged in 2 of 12 audits, for example on the 15-Day Exchange case (Call). Let the customer finish, and let an irate customer vent, before responding. Interrupting makes them repeat themselves and escalates frustration."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "CSAT not pitched flagged in 1 of 12 audits, for example on the 15-Day Exchange case (Call). Once the query is resolved, pitch for CSAT feedback before closing."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 1 of 12 audits, for example on the General Policy Query case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Tracking / Status",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed an Order and needs to know the delivery status of the Order and JC checked the details with the registred ph no and order was visible but JC could not find the details and later share the update on the refund dince RTO was raised in the Order . Need to check the One Voew details correctly ."
-   },
-   {
-    "query": "15-Day Exchange",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Repair update # EZNGPDHP8A1AB-JR , Cx needs to know the repair update and later Cx said that she wish to have the product to be exchanged . Any ways the product is sent back to the store as it is without repair . CSAT Missed , BOD and intereption needs to be avoided on call ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised an MB for the Order # EZBLRMMRE50DI-JR and its an Store Order too . JC informed on the policies and informed thar the product is on elibible fpr 15 days exchange MB is not possible . CX agreed .JC was suppose to inform the Cx also that STORE Orders are not eligible for MB too . Need to check One View and probe accordingly."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has enrolled for POP and wish to buy GC and Call was transfered to Pre sale and again the call was transfered to Post sale and JC informed thathe POP can been used for Jewel purchase only and MB cant been done and for GC purchase the additional befinit wont be given polocies explianed but the Tone needs to be a littke more better . BOD. Apology missed since MB is not possibe ."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ndue to severe delay cx requested for MB for the shaya order. Cx reched out for refund not exchange."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\ncx return was not getting picked up for MB, he was upset for the delay.Jc raised new pick for the mb, jc tried to retain cx denied"
-   },
-   {
-    "query": "General Policy Query",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx was not able to view his profile balance wanted assistance with the using of the money JC assisted the cx with the same"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was cancelled & she did not have any update on the refund, cx order was not getting picked up Cx was Irate. JC promised to get the order picked up"
-   },
-   {
-    "query": "Delivery related",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "There was a delay in dispatching the product, and the customer requested a delivery update as she was leaving the city in two days. The JC informed her that the package had reached Delhi and assured her it would be delivered either later the same day or the following day."
-   },
-   {
-    "query": "Delivery related",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "logistics team failed to deliver the customer's order, resulting in a two-day delay. While addressing the concern, the JC jumped straight to a solution without letting the customer finish speaking. The JC must practice active listening and allow the customer to fully explain their issue before offering resolution steps. listern to cx towards the end cx asked if she can disconnect JC said no need do not be deviated while attending calls."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer reached out after being denied Money Back (MB) at the store. The cx was unable to patch a call to the a friend visited store so the JC informed the customer that the store had been notified via chat, promising an update the following day due to store closing hours. However, the JC needs to improve active listening by allowing the customer to finish speaking before offering solutions, rather than interrupting or talking over them"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 69,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer called for an update regarding a product return submitted at a physical store. The JC was unable to locate the order details, causing the customer to become agitated during the conversation. The JC needs to communicate with greater clarity and precision to ensure the customer understands the status and next steps. cx was a crown member should have handeled better."
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    1,
-    3,
-    4,
-    9,
-    10,
-    11
-   ],
-   "etq": [
-    1
-   ],
-   "prob": [
-    2
-   ],
-   "sol": [],
-   "fu": [],
-   "tag": [
-    11
-   ]
-  }
- },
- "shoaibs": {
-  "name": "Shoaib_S",
-  "initials": "SS",
-  "color": "#4f46e5",
-  "cq": 85,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 14,
-  "params": {
-   "ss": 4,
-   "etq": 5,
-   "prob": 2,
-   "sol": 2,
-   "fu": 0,
-   "tag": 1
-  },
-  "aois": [
-   {
-    "cat": "etq",
-    "label": "Etiquette",
-    "text": "Long hold / delayed chat response flagged in 4 of 12 audits, for example on the Order Tracking / Status case (Call). Keep holds under 45 seconds and chat responses prompt. If you need longer, come back and update the customer."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Monotonous or dragging delivery flagged in 2 of 12 audits, for example on the Points / Loyalty Redemption (Xclusive / Encircle) case (Call). Bring energy and variation into your voice. A flat or dragging delivery reads as disinterest even when the resolution is right."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Interrupting the customer flagged in 1 of 12 audits, for example on the Delivery related case (Call). Let the customer finish, and let an irate customer vent, before responding. Interrupting makes them repeat themselves and escalates frustration."
-   }
-  ],
-  "cases": [
-   {
-    "query": "General Policy Query",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx was looking for the Purchase of the product by using Profile Balance and JC informed the details and Over all assisted the Cx for placing the Order and call was transfered to Pre sale team ."
-   },
-   {
-    "query": "Repair Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx is having the ossue with the product # R51B8E8A - SHAYA need repooshng to be done free of cost . JC informed the Cx that SHAYA polishing and epair is not in process now and once the same has been started will inform the Cx and needs to check like whether the product is exposed to chemicals or acdis ect . Need valid probing on call . Need apology for the same happened ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Due to delay in delivery in Order delivery Cx wants the same to be cancelled and JC raised for the RTO . JC informed the Cx that the Ordrr has been marked RTO and teh same will be delivered back to CL and post QC the refund will be initiated . Cx asked that she can place the Order Online and pick up from store JC was to check the availability of teh product n store or infor the SHAYA Store details since all the SHAYA PRODUCTS wont be available in stores . Need valid n probing on call ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs the delivery staus of the Order and its an Bday Gift since Cx needs the delivery of the Order asap . # EZCHNHO648BV-JM , JC checked the Order delivery status call was placed on hold and the same needs to be worked on , Call was disconnected by the Cx and jC called the twice but no response ."
-   },
-   {
-    "query": "Delivery related",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx got false update from logestic & the order was not deliverd from july. So cx reched out for delivery. vaoid multiple & long hold. also do not forget to dispose the call."
-   },
-   {
-    "query": "Points / Loyalty Redemption (Xclusive / Encircle)",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer requested assistance regarding 200 review points, but the agent failed to comprehend the issue promptly. As a result, the customer had to repeat themselves multiple times. The agent needs to improve active listening and maintain clear, crisp communication on the call."
-   },
-   {
-    "query": "Delivery related",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx informed the name of the pendent which was marked as delivered however cx did not receive the same.avoid long hold. allow the cx to finish her fustraion . hearout the cx."
-   },
-   {
-    "query": "Repair Request",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx rejected repair req amt wanted the product to be sent back to source, as cx want not getting update call for the response. avoid long hold."
-   },
-   {
-    "query": "Delivery related",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was delayed cx wanted update, JC assured to have the concerned raised. will have the delivery attempted soon"
-   },
-   {
-    "query": "Delivery related",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx called regarding the repair status, JC informed the same will get delivered in 24 hrs, However need to be more focused while seeing the cx details as minor things can irate a cx"
-   },
-   {
-    "query": "Repair Quality / Process Issue",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx had issue with the product she had given it for repair however the product had the same issue cx was irate she felt the product had quality issue. also some MG of gold was also reduced in the repair process as per the cx, & was not happy with the purchase.Jc assited the cx with all possible way, later arranged a call from store for replacement."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 69,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncustomer requested a return because the recipient did not like the product. The JC processed the return request; however, they should have probed further to uncover the underlying reason and pitched an exchange or alternative product to retain the cx."
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    1,
-    5,
-    6,
-    9
-   ],
-   "etq": [
-    3,
-    4,
-    6,
-    7,
-    11
-   ],
-   "prob": [
-    1,
-    2
-   ],
-   "sol": [
-    7,
-    11
-   ],
-   "fu": [],
-   "tag": [
-    4
-   ]
-  }
- },
- "raghuvanshr": {
-  "name": "Raghuvansh_R",
-  "initials": "RR",
-  "color": "#c2410c",
-  "cq": 84,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 10,
-  "params": {
-   "ss": 6,
-   "etq": 0,
-   "prob": 0,
-   "sol": 4,
-   "fu": 0,
-   "tag": 0
-  },
-  "aois": [
-   {
-    "cat": "sol",
-    "label": "Solution & Rec.",
-    "text": "Missed retention flagged in 3 of 12 audits, for example on the Return Initiation / Request case (Call). Make a genuine retention attempt before processing cancellations or returns: pitch alternatives, exchanges or offers first."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 2 of 12 audits, for example on the Order Tracking / Status case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Long dead air flagged in 1 of 12 audits, for example on the Order Cancellation case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Cancellation",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "SHAYA Order Cx wish to return the product , CX asked to have the Order returned in 15 days MB and JC tried for Retention but Cx needs MB only and refund TAT informed and KF raised . Cx was having an issue with the Order cancelled and refund not done . JC checked and informed the details and over the call was handeled fine . Cx approciated the JC . Hold on call needs to be worked on ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs the delivery update of the Order and its an Store PICK UP . Store has informed the Cx that due to inward issue the delivery will be delayed and JC informed that he will inform the store team to call the Cx . Cx called us and JC again informed the Cx that he has informed the Store team and they has confirmed that Order has been delivered to store and Order was delivered on 01st OCT , BOD. Need apology and empathy for the delay caused ."
-   },
-   {
-    "query": "Store Complaint",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to have the product returned , JC checked for the reason and Cx wish to have the product returned and wsh to purchase from Other Brand . Store Order since Exchange only can been done JC informed the details . Cx said that she will be visiting the store . JC informed the Cx regading the 15 days exchange polcy and seems that Cx understood that MB is possible and called to IB again informing the details . JC was suppose to inform clearly that 15 MB is only applicable for Online Orders abd for Stre Orders only 15 days exchange polocy will be applicable ."
-   },
-   {
-    "query": "Repair Status / Logistics",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs to know regardig the Repair Charges update , Product has been delivered to store and JC has arranged an call back from the store . Apology for the delay caused needs to be seeked."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "reversr pick up was not done for PEE59096, cx informed the req was raised & the product pick up was not done , JC informed the same will be done in 3-4 days"
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx one order was cancelled & One order ID was confirmed However cx was confused. so she reched out for confirmation. JC missed pronunced the product names wrong."
-   },
-   {
-    "query": "Delivery related",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was not getting delivered JC Added in the ticket to have the same delivered ASAP."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx felt the product weight was less and felt the bangle will change its shape if requrly used also the offer has been changed hence wanted return only"
-   },
-   {
-    "query": "Delivery related",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know the status of the delivery, JC raised ticket nd the update was to get it delivered next day"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \ncx wanted to return the Shaya jewellery as she did not like the product. Should have pitched well to retain the cx,"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 50,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention\nCustomer requested a return as the mangalsutra did not suit her, noting a discrepancy in karatage (believed it was 9kt, but it was 14kt). The JC failed to pay attention to the customer's query and missed deliver the right retention pitch, resulting in missed retention opportunity for the product.\n\nAreas for Improvement: Active listening/query comprehension, product knowledge clarity, and effective retention pitching."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Whatsapp",
-    "comment": "Retention\n\ncustomer requested a refund after receiving no prior updates. The JC explained the refund process and successfully initiated it; however, the retention pitch could be improved to help prevent order MB"
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    1,
-    3,
-    5,
-    7,
-    10
-   ],
-   "etq": [],
-   "prob": [],
-   "sol": [
-    2,
-    9,
-    10,
-    11
-   ],
-   "fu": [],
-   "tag": []
-  }
- },
- "umraf": {
-  "name": "Umra_F",
-  "initials": "UF",
-  "color": "#0f766e",
-  "cq": 81,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 14,
-  "params": {
-   "ss": 6,
-   "etq": 2,
-   "prob": 3,
-   "sol": 3,
-   "fu": 0,
-   "tag": 0
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missing positive/ownership phrases flagged in 4 of 12 audits, for example on the Negative Sentiment case (Call). Use ownership phrases such as \"I will personally check this for you\" or \"Let me make sure this gets resolved\" instead of neutral or negative wording."
-   },
-   {
-    "cat": "prob",
-    "label": "Probing",
-    "text": "Irrelevant or insufficient probing flagged in 3 of 12 audits, for example on the Negative Sentiment case (Call). Probe with purpose: ask the questions that confirm the order, the exact concern and what the customer expects before giving a resolution."
-   },
-   {
-    "cat": "sol",
-    "label": "Solution & Rec.",
-    "text": "Lack of ownership on resolution flagged in 3 of 12 audits, for example on the Negative Sentiment case (Call). Own the resolution end to end: raise the right request, set a clear timeline and make sure the customer knows exactly what happens next."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Negative Sentiment",
-    "score": 57,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed an Order in store and Cx said that he is facing the issue with the Invoice and Cx is yet to pick up the Order . JC informed the Cx will be receiving an call back for the same from the store team . Need to check the Cx concern and act accordingly. BOD ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx missed an call and call us back . JC checked and the Order was returned back to us and JC checked the details one of the product has been delivered and once of the SKU has been returned back to us . Cx said that no calls received the from BD and needs refund for the same , JC has raised 15 days MB and needs more apology on call and need to try for Retention like redispatching or adding the amount to Cx profile ."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Payment is getting debited from the Bank Account , JC checked the details and no amount is debited from us and DG payment done via Phone Pe and informed the Cx to call the CC of PP . Needd more probing on cal like inform the CX that the Payment has been deboted for DG and how the same can been soled and get the refund ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to have thr product to be returned since the length is not suiting the Cx . Need more Retention effort on call . Return pick up informed ad TAT informed . Later on Cx asked for the refund . JC needs o sound a little more actiev on call . Need a little more ownership on call ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 71,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wants to know the delivery status of the Order , dispatch and delivery is getting delayed , JC informed the details . TAT informed . Cx was asking for an Manager Call back and Cx will be travelling and he wont be available for receive the delivery of the Order . Tone needs to be woked on and need not rush and repeative the same details on call ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Order delivery status , dispatch has been delayed and the EDD for the Order will be on 12th October . Need apology and empathy on call for the delay in delivery . Cx was asking for the store pick up ."
-   },
-   {
-    "query": "Order Cancellation",
-    "score": 94,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Due to delay in dleivery of the Order Cx has cancelled the Order and not received the refund . JC checked the details and informed the update . TAT given for the refund . Hole Procedure needs to be worked on . KF has been raised by Emails team and still in process ad JC has shared he email to the Cx as the Cx asked for ."
-   },
-   {
-    "query": "Repair Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs the Repair update for the product dropped to the Store . JC checked and informed that the Order is yet to be dispatched and will check and get back to the Cx with in 9 Pm and JC was connected over the WA with the Cx and shared the update for the repoair Order delivery . No apology for the delay happened for repair and empathy needed."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "CX has enrolled for POP and only done with 1 month Payment .Since the Cx didnt utilized the same for purchase the amoumt was convereted to DG with 3% of deductions and Cx was asking for the refund of the full amount where as the per the CL policies the same cant been done . JC informed the detaiks with teh Cx but the Cx was not able to understand the same and was asking for the refund . It would be better that JC would check the Cx language preference. BOD."
-   },
-   {
-    "query": "Digi Gold Sell-back (Withdrawal)",
-    "score": 94,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has enrolled for DG in 2024 and now he wish to sell the same and the same is not happening and JC informed the Cx that she will check and call back . Cll back done and jC informed the Cx that the DG was purchased from PHONE PE Cx needs to reach out to CC of PP and they wil be able to assist the Cx . CSAT needs to be seeked post solving the Cx query and not before that . Cx needs to change his Bank account details and JC over all assisted the Cx."
-   },
-   {
-    "query": "Repair Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has given the products for repair and needs to know the update on the same . Cx needs to know the status , JC needs to check the KF raised date since ist the same day JC receoved the call and TAT and process needs to be informed clearly to the Cx . Repair charges any Cx will be receiving an call the needs ti be informed ."
-   },
-   {
-    "query": "Product Broken / Damaged",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Good work!!"
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    1,
-    3,
-    4,
-    5,
-    7
-   ],
-   "etq": [
-    6,
-    9
-   ],
-   "prob": [
-    0,
-    2,
-    10
-   ],
-   "sol": [
-    0,
-    1,
-    3
-   ],
-   "fu": [],
-   "tag": []
-  }
- },
- "chanchals": {
-  "name": "Chanchal_S",
-  "initials": "CS",
-  "color": "#be123c",
-  "cq": 79,
-  "audits": 12,
-  "ncf": 1,
-  "totalErrors": 13,
-  "params": {
-   "ss": 8,
-   "etq": 1,
-   "prob": 1,
-   "sol": 1,
-   "fu": 0,
-   "tag": 2
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills · NCF",
-    "text": "1 NCF this month (Order Tracking / Status). This month's Inbound NCFs were incorrect process information on Shaya repairs and store-order moneyback, and argumentative handling of an irate customer. Confirm the SOP before committing, and let the customer vent and acknowledge before you explain."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missed empathy flagged in 3 of 12 audits, for example on the Order Tracking / Status case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Long dead air flagged in 3 of 12 audits, for example on the Repair Request case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Tracking / Status",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Order delivery status , Address check done . Cx has shared the address and JC updated . Intereption needs to be avoided . BOD . Need more positive phrases on call since the delivery of the Order is gettong delayed . Cx was having an query on the Order delivered which is yet to be marked delivered and JC informed the same will be updated ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Call was transfered to post sale team and call was blank and JC tried reaching he Cx but no response and SMS shared ."
-   },
-   {
-    "query": "Order Tracking / Status",
     "score": 0,
     "ncf": true,
     "date": "Call",
-    "comment": "Cx has placed an Order for GC and the same is not delivered and CX wants call back from the Manager and Cx is irate , JC was interepting the Cx on call . JC sounded rude on call . Sounded like JC was kept on aruging with the Cx and JC infomreed the Cx that she has done what ever she can she has done and will arrange the call back ."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 90,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has cancelled an Order and amount is added to profile and cx was looking for placing an New Order . Cx needs assistance for the placing the Order . JC guided the Cx fpr making the payment and placing an Order . Cx was not able to place the Order since the profile balance is not visible in the profile and Tech issue . JC informed that she will check and get bakc by 5 Pm on the same day. Need more apology on call."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 56,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has purchased an product of 9 KT and the sane ha sbeen became brown colour with in few months . Probing needs to be done from JCs end . Placing the call on hold without the Cx is not as per process. JC asked to share the piccs ofthe same to be shared ti her via WA so that she can check and update the details . No empathy and apology on call . Tagging Missed ."
-   },
-   {
-    "query": "Repair Request",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wants to know the repair status of the Order and JC checked and informed the details . Dead air needs to be worked on ."
+    "comment": "Cx wants Order del;ivery status on her SHAYA products. One SKU ha sbene marked RTO and for other its was cancelled due to QC issue with the product and Cx wish to have the refund to be processed to her Bank account . Need apology on call . CX needs an email confirmation for the same and shared by JC . Need more poalogy on call bec one of the ordr was cancelled and one has been marked RTO . Mail not shared."
    },
    {
     "query": "Return Initiation / Request",
-    "score": 88,
+    "score": 63,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx said that the SHAYA Product purchased is not worth as seen per the image and wish to have the same returned in 15 days MB . Cx needs refund only and not willing to go with exchange . Hold needs to be worked on ."
+    "comment": "Cx has raised an 15 days MB and the same was rejceted due to System glitch and the Cx has visited the store and wish to have the Order dropped the product . JC raised an exception and spoke with the store team and informed that teh same needs to be taken inward in 15 days MB . JC was suppose to raise the exception ad not to inform the store team to do the same.Information was suppose to be informed to Cx also since Cx was available on call , because of the same Cx called us back twice. Need apology and empathy on call and ownership. No Retention and reason for the return checked , BOD."
    },
    {
     "query": "Return Initiation / Request",
-    "score": 88,
+    "score": 63,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx wish to have the product returned under 15 days MB . Dead air needs to be avoided. Make the Cx repeat the query which needs to be avoided BOD. Cx has purchased the product twice , Retention tried but Cx needs MB only."
+    "comment": "Cx has raised pick up and the same is not getting done . # I4BA5341 Cx said that she has received he product in an Tranished condition and the JC missed to check and assit the CX and thats the reason for the return . Picm up shared and pick up and refund completed . Need more pology and empathy on call ."
    },
    {
-    "query": "Return Initiation / Request",
+    "query": "Random Audit",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx has placed an Order # Q3355ECD and raised for return for 15 days MB but the same can been taken in 15 days exchange Only since TC amoujt has been utilized in the Order and the previous JC missed to check and JC informed the details and process to the Cx and over all TAT for the process too . Cx was convienced ."
+    "comment": "Good"
    },
    {
-    "query": "General Policy Query",
-    "score": 88,
+    "query": "Random Audit",
+    "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx has enrolled for POP and no Cx wish to have the same to be cancelled and processed with the refund . JC checked for the details and JC informed like the amount cant been refunded as per CL Policies but he JC needs to add also like the plan is basically for purchase and only Jewel purchase can been done . Need more probing on call ."
+    "comment": "Good"
    },
    {
-    "query": "Refund Status / Delay",
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "credit balance"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "store pick up"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Good Job"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Good Job"
+   },
+   {
+    "query": "15-Day Exchange",
     "score": 75,
     "ncf": false,
-    "date": "Call",
-    "comment": "Cx has given the product for LTB in Store on 30th Sep and sue to Medical Emergency Cx needs the refund to be done asap and due to the Bank Account updated the Cx was not getting the refund done and later on Cx has updated the New Bank account and received Rs.1 for confirmation and Cx needs the amount to be refunded since he needs the same for medical emergency . JC informed the refund will be done asap and the product is returned on 30th Sep and TAT will be 4-7 working days needs to be informed . A lttile empathy on call needs to be there . WA connectivity informed ."
+    "date": "Whatsapp",
+    "comment": "no clarity was given in 24 hrs & profile balance is also less"
    },
    {
-    "query": "Refund Status / Delay",
+    "query": "15-Day Exchange",
+    "score": 88,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "Cx said she was connected in mng there was no connect back"
+   },
+   {
+    "query": "Credit Balance",
     "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Retention \nThe products were not as per cx expections she wanted refund did not want profile balance"
+    "comment": "complete assistance provided"
+   },
+   {
+    "query": "Credit Balance",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "complete assistance provided"
+   },
+   {
+    "query": "Credit Balance",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose the lead"
+   },
+   {
+    "query": "Credit Balance",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "rate of speech needs improvement, while sharing info need to be calm & composed."
    }
   ],
   "paramCaseMap": {
    "ss": [
-    0,
-    2,
-    3,
-    4,
-    5,
     6,
     7,
-    10
+    8,
+    9,
+    20,
+    24
    ],
-   "etq": [
-    4
-   ],
+   "etq": [],
    "prob": [
-    9
+    1
    ],
    "sol": [
-    2
+    1,
+    7,
+    8,
+    9,
+    19
    ],
-   "fu": [],
+   "fu": [
+    7
+   ],
    "tag": [
-    0,
-    4
+    23
    ]
   }
  },
@@ -1709,160 +1883,15 @@ const AGENTS = {
   "name": "Karthik_N",
   "initials": "KN",
   "color": "#1d4ed8",
-  "cq": 79,
-  "audits": 12,
-  "ncf": 0,
-  "totalErrors": 14,
-  "params": {
-   "ss": 9,
-   "etq": 4,
-   "prob": 0,
-   "sol": 1,
-   "fu": 0,
-   "tag": 0
-  },
-  "aois": [
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Monotonous or dragging delivery flagged in 4 of 12 audits, for example on the Refund Status / Delay case (Call). Bring energy and variation into your voice. A flat or dragging delivery reads as disinterest even when the resolution is right."
-   },
-   {
-    "cat": "etq",
-    "label": "Etiquette",
-    "text": "Long hold / delayed chat response flagged in 3 of 12 audits, for example on the Delivery related case (Call). Keep holds under 45 seconds and chat responses prompt. If you need longer, come back and update the customer."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Missing positive/ownership phrases flagged in 2 of 12 audits, for example on the Order Tracking / Status case (Call). Use ownership phrases such as \"I will personally check this for you\" or \"Let me make sure this gets resolved\" instead of neutral or negative wording."
-   }
-  ],
-  "cases": [
-   {
-    "query": "Order Tracking / Status",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx needs to know regarding the INTL Order delivery status . JC informed that he will be arraning an call from the INTL Team . Cx was informing that he is not getting any update for the same and is getting delayed in delivery . CSAT picth needs to be avoided since cX quey is not resolved ."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 71,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has enroled for DG via Phone Pe and needs to know regarding the same . JC informed the Cx that the same needs to be checked with the Phone Pe Cxustomer service since we cant check the details and Cx agreed . JC needs to infor the CX that since the enrollment is done via PP only they hav ethe access to view and assist the Cx and we dont have ,Need apology and empthy on call."
-   },
-   {
-    "query": "Order Tracking / Status",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has placed an Order # Y2055EC0 and due to delay in delivery of the Order Cx was irate and needs the dleivery to be done asap . Order was delivered on the same day . Dead air needs to be avoided and need empathy on call ."
-   },
-   {
-    "query": "Repair Status / Logistics",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has given the product for repair , Cx needs to k ow the repair update , JC informed that he will be arranging an call back from Store since the product has been delivered to the store and over all the call handeling was fine ."
-   },
-   {
-    "query": "Delivery related",
-    "score": 88,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer requested an update on delivery. The agent raised a ticket and shared the required details with the customer; however, the agent needs to ensure sentences are fully completed during communication. Overall communication needs to be more polished"
-   },
-   {
-    "query": "Delivery related",
-    "score": 94,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know the delivery update as previousl in the app it stated delaivery by 14th OCT however if the same was not possible by next day 12PM then cx requested the delivery on saturday. Avoid long hold"
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 81,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to cancel the order placed, cx wanted to know the exact amount that will be transferred to cx wallet, need to provide more polished info to cx as cx was getting confused throught the explanation."
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 69,
-    "ncf": false,
-    "date": "Call",
-    "comment": "customer cancelled an order, and the balance was transferred to their profile balance. The customer called requesting a money refund. JC repeated details already shared and failed to place the call on hold while checking details, causing long silent gaps and this could lead the customer to repeatedly ask for updates. On a positive note, the refund process was explained clearly and the request was raised."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx shaya order was paid by agent later she had multiple done & she felt uncomfertable, Jc sounded underconfident & the payment informations were not clear."
-   },
-   {
-    "query": "Delivery related",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Shaya order delay cx wanted update on the same, however raising concern multiple time the product was not dispatched , JC was monotonus call was not placed on hold & the response was assuring the cx"
-   },
-   {
-    "query": "Delivery related",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx order was delayed JC did not provide an accurate info however JC should avoid repeting himself"
-   },
-   {
-    "query": "Refund Status / Delay",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Retention \nCx wanted to return as the product was very small not fetting her ears, need to improve retention pitch & polished tone"
-   }
-  ],
-  "paramCaseMap": {
-   "ss": [
-    0,
-    1,
-    2,
-    4,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "etq": [
-    5,
-    6,
-    7,
-    9
-   ],
-   "prob": [],
-   "sol": [
-    11
-   ],
-   "fu": [],
-   "tag": []
-  }
- },
- "shazunnisas": {
-  "name": "Shazunnisa_S",
-  "initials": "SS",
-  "color": "#0369a1",
-  "cq": 78,
-  "audits": 12,
+  "cq": 89,
+  "audits": 25,
   "ncf": 0,
   "totalErrors": 17,
   "params": {
-   "ss": 10,
+   "ss": 8,
    "etq": 1,
-   "prob": 2,
-   "sol": 2,
+   "prob": 3,
+   "sol": 3,
    "fu": 0,
    "tag": 2
   },
@@ -1870,133 +1899,224 @@ const AGENTS = {
    {
     "cat": "ss",
     "label": "Soft Skills",
-    "text": "Missed empathy flagged in 4 of 12 audits, for example on the Return Initiation / Request case (Call). Acknowledge the customer's situation and apologise for any delay or inconvenience before moving to the process. A sincere, specific apology in the first response changes the tone of the whole interaction."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Monotonous or dragging delivery flagged in 2 of 12 audits, for example on the Refund Status / Delay case (Call). Bring energy and variation into your voice. A flat or dragging delivery reads as disinterest even when the resolution is right."
+    "text": "Flagged in 8 of 25 audits: missed empathy (3), tone not inviting (2), dead air (1). Let the customer finish, and apologise early when a delivery is delayed."
    },
    {
     "cat": "prob",
     "label": "Probing",
-    "text": "Irrelevant or insufficient probing flagged in 2 of 12 audits, for example on the Return Initiation / Request case (Call). Probe with purpose: ask the questions that confirm the order, the exact concern and what the customer expects before giving a resolution."
+    "text": "Flagged in 3 of 25 audits: OneView not checked (1), lack of probing (1). Check OneView before responding so your update is based on the latest status."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 3 of 25 audits: ownership missing on resolution (3). Offer the store visit option when a pickup is delayed, and own the refund until it is confirmed."
    }
   ],
   "cases": [
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx wish to change the product and wish to place an New Order , JC denied the same since the product is getting ready for dispatch and Cx asked to have the same cancelled . JC informed that she iwll mark the product RTO and internal words needs to be avoided . Later on Cx said not to mark RTO for the Order . Need to check the reason for the cancellation and need to work on valid probing and inform the Cx that post RTO done the amount will be added to profile and Cx can place the New order ."
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has raised an return but the same has not been picked up . Cx didnt liked the product . Retention needs to be tried but the JC has approved for the MB . Need empathy on call and no retention effort on call ."
-   },
-   {
-    "query": "Store Complaint",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx has used 15 days exchange amount to make an purchase of the Order # EZBLRSJP3245L-JM and Cx needs to know the GWD for the same product and Store team has raised the KF for the same but the same has been rejceted because its an 15 Days exchange and the amount will be added to profile ony and not to teh Bank account , JC informed the details but misse to inform the details like 15 days exchange amount has been use in the Order and the same can been only credited to Cx profile not to Bank Account. Valid probing needed and apology missed."
-   },
    {
     "query": "Order Tracking / Status",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx needs the Order delivery status and JC checked and informed the details . Order was delivered on the same day . Need apology for the mess happened and inform the CX that Order is OFD and dead air on call needs to be avoided ."
+    "comment": "Cx has not received the delivery of the Order but the same has been marked delivered to the store where as the CX has update the address for the delivery is his residence address . Cx needs the delivery to his address biut the Order was marked returned in 15 days MB. No apology or empathy on call ."
    },
    {
     "query": "Refund Status / Delay",
-    "score": 69,
+    "score": 50,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted update on her order Marquise Strips Reversible Diamond Hoop Earrings. refund was delay. JC needs to be more assuring & confident while communicating to cx"
+    "comment": "Cx wants the Order to be cancelled and place an New order from store but now he wants the refund to source only . Retention tried and but Cx needs refund only and refund raised from profile . C SAT Missed and WOW pitched. BOD ."
    },
    {
-    "query": "Delivery related",
+    "query": "Order Tracking / Status",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted update on her suidhaga earring, As it showed out for delivery. sounded muffaled need to be more confident & polished on the call"
+    "comment": "Cx needs the delivery person contact no who is delivering the Order . JC checked the details and informed details including the delay in delivery . Need apology for the same. Cx was asking formthe delay in dleivery of the one Order and JC informed the details ."
    },
    {
-    "query": "Delivery related",
+    "query": "Return Initiation / Request",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Pick up is getting delayed and the pick up is nt happening . Cx was calling us back to back for the same issue . SV needs to be informed , missed . Need valid probing on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx order delivery was not clear witht he product details, JC could ahve been more polished while . could have pitched buy one get one offer"
+    "comment": "Cx wants the Order delivery status . Dead air to be avoided . JC checked and informed the update ."
    },
    {
-    "query": "Delivery related",
+    "query": "Digi Gold Sell-back (Withdrawal)",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is not able to seel the DG and JC checked and informed the Cx that the 1 of the Payment ha sbeen done via CL and rest all are done via PP so the same ca been sold from PP only. Need to seek apology for the mess ."
+   },
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 100,
+    "ncf": false,
+    "date": "",
+    "comment": "Order delivery issue and Cx needs the update on the same . JC informed that he will maks sure the order will be delivered soon and he will take the measures from his end ."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to know regarding the POP Redemption . JC checked and informed the details like when the Cx will be able to make the purchase using POP . Tagging Missed . Need to give a little more clarity on the POP puurchase ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised the return the product due to size issue , Retention tried by JC but CX is not interested and needs refund to source . Pick up TAT needs to be informed is 4-5 days post TP delivered . BOD."
+   },
+   {
+    "query": "Repair Request",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted update on the order deliveryjc shared the info however failed to tag"
+    "comment": "Cx is facing issue with the size of the ring and needs to know whether she needs the product with repair or 15 days exchange . Process informed by JC and Cx needs to know regarding the repair charges . JC needs to inform that once te product is tacken for repair and post QC only the charges can been confirmed . Need a little more clarity on probing ."
    },
    {
-    "query": "Delivery related",
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
     "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted update on the order delivery JC shared the AWB number. the communication was incomplete."
+    "comment": "payment was not processed so JC informed cx to re order the same, allow the cx to finish"
    },
    {
     "query": "Payment Reversal / General Refund",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx payment failed, JC assisted cx with the info that there may be sync issue if it does not get through the same would be refunded to th source. should have checked if we have received the payment or not & provided accurate solution to cx"
+    "comment": "payment was not processed so JC informed cx to re order the same, allow the cx to finish & cx query was the same offer or points not getting applied."
+   },
+   {
+    "query": "Payment Reversal / General Refund",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "payment was not processed so JC informed cx to re order the same"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Lead disposition and process knowledge. The lead was not disposed properly, indicating gaps in process familiarity that affected delivery confidence of the issue ."
+   },
+   {
+    "query": "Credit Balance",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Repair charges were well explined"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx received a cancellation mail for one of her product However the same was not canceled & the order was processed"
+   },
+   {
+    "query": "Product Broken / Damaged",
+    "score": 69,
+    "ncf": false,
+    "date": "Call",
+    "comment": "need to do crisp & clear information, sounded very monotous lack of assurance over the call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted quicker delivery for a birthday gift, and the JC informed that it would be delivered by the 12th; should have probed better on changing the design or buying an item readily available in-store, avoided silence while communicating, and noted the ticket raised AOI: Better probing on design change/ready in-store options and staying vocal/active during communication."
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer was highly irate and disappointed because a delayed order was meant as a special gift and left them with nothing to present"
    },
    {
     "query": "Return Initiation / Request",
-    "score": 63,
+    "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "customer called seeking an update on her exchange request as well as information regarding her previous orders. The JC needs to practice active listening to address all customer queries accurately and display greater confidence when delivering information, incorrect taging selected."
-   },
-   {
-    "query": "Order Status / Tracking",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted an update on her order as the oder was delay in dispatch, JC sounded monotonus need to be assuring. cx felt unherd on the call"
+    "comment": "Customer wanted to return an item because it was too small; the JC pitched an exchange, which the customer declined since she purchased it on a better offer, and requested MB instead."
    }
   ],
   "paramCaseMap": {
    "ss": [
     0,
-    1,
     2,
     3,
     4,
-    5,
-    8,
-    9,
-    10,
-    11
+    15,
+    16,
+    18,
+    21
    ],
    "etq": [
-    4
+    1
    ],
    "prob": [
-    0,
-    2
+    3,
+    7,
+    9
    ],
    "sol": [
     1,
-    6
+    3,
+    22
    ],
    "fu": [],
    "tag": [
     7,
-    10
+    21
    ]
   }
  },
@@ -2004,119 +2124,696 @@ const AGENTS = {
   "name": "Muzakir_N",
   "initials": "MN",
   "color": "#16a34a",
-  "cq": 71,
-  "audits": 12,
+  "cq": 88,
+  "audits": 26,
   "ncf": 0,
-  "totalErrors": 17,
+  "totalErrors": 18,
   "params": {
-   "ss": 9,
-   "etq": 1,
-   "prob": 2,
-   "sol": 2,
+   "ss": 10,
+   "etq": 0,
+   "prob": 3,
+   "sol": 4,
    "fu": 0,
-   "tag": 3
+   "tag": 1
   },
   "aois": [
    {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 10 of 26 audits: missed empathy (5), tone not inviting (2), grammar or addressing errors (1). Apologise first on return and quality complaints. Empathy was missed on 5 of these calls."
+   },
+   {
     "cat": "sol",
-    "label": "Solution & Rec. · Significant Markdown",
-    "text": "NCF removed on review on the General Policy Query case (Call), with significant markdowns applied instead for failing to take ownership and missing positive/ownership statements. When a customer reports a lost or damaged product, own the next step: explain clearly what is covered, ask for the proof needed, and use phrases like \"Let me make sure this is taken care of for you\" instead of sounding dismissive."
+    "label": "Solution & Rec.",
+    "text": "Flagged in 4 of 26 audits: ownership missing on resolution (3), incorrect information (1). Check the process before you commit. For example, Shaya pickups do not come with a TP."
    },
    {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Grammar / addressing errors flagged in 4 of 12 audits, for example on the Return Initiation / Request case (Call). Re-read before you send. Check the customer's name, spelling and sentence structure, because one small slip makes the whole reply look careless."
-   },
-   {
-    "cat": "ss",
-    "label": "Soft Skills",
-    "text": "Tone not inviting flagged in 2 of 12 audits, for example on the Lifetime Exchange (LTE) Request case (Call). Keep the tone warm and open so the customer feels comfortable asking follow-up questions, especially when they are frustrated."
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 3 of 26 audits: lack of probing (3). Ask the right questions at the start so you understand the full issue before giving a solution."
    }
   ],
   "cases": [
    {
-    "query": "Repair Status / Logistics",
-    "score": 86,
+    "query": "Return Initiation / Request",
+    "score": 50,
     "ncf": false,
     "date": "Call",
-    "comment": "Repair Status for the product # EZDELSTXD96FP-JR , Cx has received an SMS that the order will be delivered soon . JC checked and informed upfate , CX wants to know the Order delivery to the Store or not . JC informed that he will inform the store team to call the Cx . Need to work on probing and answer the Cx query directly based on calls received ."
+    "comment": "Cx has raised an return and the same is not picked up yet Cx is irate on the same needs the pick up yo be done asap . Need more apology on call . Cx didnt liked the design and Retention tried bur Cx needs refund only and Cx needs the call recording of the call . Cx was asking that SV can been possible and JC missed to address the same . JC needs to work on tone and modulation ."
    },
    {
-    "query": "Digi Gold Sell-back (Withdrawal)",
-    "score": 100,
-    "ncf": false,
-    "date": "Call",
-    "comment": "CX asked the JC to slower down the speed but JC did normal call opening only . Cx said that Rs. 500 / - is getting debited from his Bank account from Phone Pe and amount is getting debited for DG . JC shared the Phone pe CC care no and asked the Cx to call them ."
-   },
-   {
-    "query": "Lifetime Exchange (LTE) Request",
+    "query": "Repair Request",
     "score": 63,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx has purchased the product on 2018 and due to system issue or ERP migratition we are not able to check the details . JC informed the Cx to visit the store and they can help the Cx . Cx wants to go with LTE and value needs to upated . Cx was asking the details like why the details are not upated and whey he needs to go to the store .JC needs to a little more polite on call and inform the Xx that due to ERP migiration the old data cant been fetched and back end is working on the same and for this case Cx is pleased to visit the store . Need more probing on call"
+    "comment": "Cx needs to resize the product and needs to know the update on the same . SV informed for the same . TAT informed . Infor shared . Cx needs an call back for the repair charges , Appox charges informed . JC needs to be a little more polite an dinform the details ."
    },
    {
-    "query": "15-Day Exchange",
-    "score": 88,
+    "query": "Return Initiation / Request",
+    "score": 100,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx was facing issue with her Exchange Order and JC checked nd informed the Cx and also informed tha he will check and get back . JC tried reaching the Cx with an update but the call went unanswered . SMS sent . Tagging Missed ."
+    "comment": "Cx is looking for the 15 days MB since the Cx didnt liked the product and its so thin. Retention tried but Cx needs refund ."
    },
    {
     "query": "Order Cancellation",
-    "score": 75,
+    "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "cx wanted update on the cancelled order.allow the cx to finish understand the cx query & assit with solution do not overpower."
+    "comment": "Cx has placed an Order return and she has not received any update . Cx was irate and needs the amopunt to the source ony ans the Order placed was an Exchange Order and JC informed that if the Order is not an exchange , POP amount then the same can been credited back to the Source and requested the CX to wait till the pick up is done post that the wallet amount can been transfered to SOURCE , Cx agreed . Apologise for the mess needs to be there ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know te status of teh same # WA588F18 the same has bene cancelled not yet delivered and Retention tried but the Order was cancelled due to the systen glitch . Need apology for the mess happened and Cx needs refund only . Refund raised . TAT informed."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is facing issue with the Quality of the SHAYA product the product coating is getting plead off with in a month . Need apology on call for the same happened . JC asked the Cx to sent the Image of the product to WA so that he can check and do the needful . Later Cx was connected onm WA team and Ms. Shruthi has raised for the CE and pick up initaited for FVE . Need to have basic probing on call for SHAYA Product gettung faed or coating gets pealed off. Cx shared the vidoe of the product over the WA and JC informed that the prodict looks fine and only polishng is needed but now the same cant been since SHAYA repair is on hold . But the same was returned in FVE, Later ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the Order to be picked up asap and no one has visited the Cx for the Order pick up . Store drop suggested by the JC . Cx was looking for some oter designs and Cx said that she will viist the store ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to wrong request the refund was nit done and the amount has been added to teh Cx profile . JC checked and raised for refund . Need to seek apology for the same on behalf of the Store ."
    },
    {
     "query": "Return Initiation / Request",
     "score": 63,
     "ncf": false,
     "date": "Call",
-    "comment": "cx expressed dissatisfaction, JC was confused in the call.told JC product name & stated the order ID. failed to dispose the lead"
-   },
-   {
-    "query": "General Policy Query",
-    "score": 50,
-    "ncf": false,
-    "date": "Call",
-    "comment": "Cx lost his product & wanted to understand about the brand insurance, Could have told cx our products r insure if any damage during order deliveryor transit. Did not take any snip or request for any proof from cx. sounded rude on the call. [Revised: NCF removed on review. Significant markdowns applied under Soft Skills (positive/ownership statements) and Solution & Recommendation (failed to take ownership).]"
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 50,
-    "ncf": false,
-    "date": "Call",
-    "comment": "miss spelled the prduct name, overpowering the cx did not allow the cx to finish the convo. did not sound customer centric was rude on the call conversation did not go well. do not be robotic repet same thing allow cx to speak. ur here to listern to cx & help."
-   },
-   {
-    "query": "Shaya Order Status / Tracking",
-    "score": 75,
-    "ncf": false,
-    "date": "Call",
-    "comment": "call was very much audible intrupted the cx while explining, making cx repet is not good practise. adressed incorrectly mam to sir."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 50,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx said his friend ac got frud transection ID, JC did not understand the cx query did not allow cx to explin. made the cx repet the issue multiple time. also aoid repeting same thing over & over again."
+    "comment": "Due to size issue the Cx wish to have the product returned and its an SHAYA Product . Dead air on call to be avoided . Return tried but Cx has laready placed the Order . No TP will be delivered for SHAYA Wrong info and pick up done and refund processed . Empathy needs to there on call ."
    },
    {
     "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to the product quality issue of the SHAYA product Cx needs refund . Retention tried but Cx needs MB only . TAT informed . Cx was extrelly irate . Refund raised and on process."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 88,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "failed to dispose the lead"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 88,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "credit balance"
+   },
+   {
+    "query": "Document required",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's uploaded documents were not linked in the app, so the customer called for help and the JC assisted with expediting the delivery."
+   },
+   {
+    "query": "Return Initiation / Request",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Retention\ncustomer called with a refund-related query, and the JC provided the transaction ID. However, the JC needs to work on their overall communication skills during customer interactions."
+    "comment": "Misspelled the product name during the interaction"
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx wanted to check if he can collect the gold coin from the store very same day. irrelevent probing, need to work on better choice of words."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx requested cancellation by mistake wanted to cancel the same & add gift text JC assited the cx with the required details."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer initiated a pickup on November 10 that was delayed/not getting picked up and visited the store for help; the JC assisted with the exchange exception request and resolved the query."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer had a size issue, placed a new order in a different size, and requested a refund on the older order since the exchange option wasn't available on the app; the JC made the customer repeat the issue, with \"Listening/Understanding skills\" and \"Irrelevant probing done or Lack of probin. AOI: Listening/understanding skills and relevant probing so the customer doesn't have to repeat themselves."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    19,
+    21,
+    22,
+    25
+   ],
+   "etq": [],
+   "prob": [
+    5,
+    22,
+    25
+   ],
+   "sol": [
+    0,
+    1,
+    5,
+    8
+   ],
+   "fu": [],
+   "tag": [
+    18
+   ]
+  }
+ },
+ "nitheeshr": {
+  "name": "Nitheesh_R",
+  "initials": "NR",
+  "color": "#2563eb",
+  "cq": 88,
+  "audits": 25,
+  "ncf": 1,
+  "totalErrors": 14,
+  "params": {
+   "ss": 8,
+   "etq": 2,
+   "prob": 1,
+   "sol": 2,
+   "fu": 0,
+   "tag": 1
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 8 of 25 audits: missed empathy (4), interrupting the customer (3), tone not inviting (1). This includes the NCF: the customer asked not to be interrupted, and it kept happening. Stay patient, let the customer finish and never talk over them."
+   },
+   {
+    "cat": "etq",
+    "label": "Etiquette",
+    "text": "Flagged in 2 of 25 audits: CSAT not pitched (2). CSAT was missed on 2 calls, including the NCF call. Pitch CSAT on every conversation, as a miss will now be given as an NCF."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 2 of 25 audits: ownership missing on resolution (2). Raise the ticket or request yourself, and stay on it until the customer has a clear answer."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Repair Status / Logistics",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the update on the repair order ad JC informed that the Order has been delivered to the store and Cx can collect the product and mean while he will arrange an call back from the store . Cx agreed ."
+   },
+   {
+    "query": "Digi Gold Sell-back (Withdrawal)",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was not able to sell teh DG and over all the JC assisted the Cx and asked the Cx to add the different Bank account details and seel the DG so the same will be refuned back to his Bank account . Need empathy on call since the same was causing delay and TAT for refund iwll be 48-72 hrs not excat 48 hrrs, BOD."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants the Order to be cancelled and place an New order from store but now he wants the refund to source only . Retention tried and Cx agreed for the same . C SAT Missed . BOD ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Return pick up is not done and CX is irate on the same . Cx was calling repeately since the pick is nt done and she is not getting any calls for the pick up . Cx said she asked for the email confirmation but not received. TP is not marked delivered and JC informed the TAT . Interption needs to be avoided or controlled . Need to pitch for Store Visit. JC shared the email to the Cx."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 0,
+    "ncf": true,
+    "date": "Call",
+    "comment": "Cx needs the Order status . Cx wants to know the Order dispatch status and why the same is getting dispatched fro different places JC informed the details . Over all the Cx query was address by the JC but need to have a little more patience on call . JC was iInterrupting the customer and Cx asked the JC to not to Interrupt her and the same was getting repeated . Sounded a little rude on call . CSAT Missed."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised for an Return of the Product and process informed . Retention tried but CX needs MB only ."
    },
    {
     "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know regarding the 15 days days exchange amount and the same needs to be transfered toi his profile and JC checked ad informed the details on the call and later Cx said raised for an return and its processed ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that Wrong Product has been picked up instead of CL Product . JC informed that we will be dispatching the product back to the same address and willm have the Correct Order picked up . Cx was fine with that . Hold on call to be worked on , BOD."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to have the produt to be exchanged due to size issue . Retention tried ad Cx needs refund only . Cx wish to return the product in 15 days MB from exchange and JC informed the Cx to reject the same and raise an New pick up request . New pick up KF ha sbene raised . Retention needs to be tried even mpore better . BOD."
+   },
+   {
+    "query": "Lifetime Exchange (LTE) Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has purchased an product and its getting some issue and Cx wish to have the product to go with exchange . LTE value details but need to check the details before informing to the Cx .BOD. Over all the JC assistsed the Cx well and informed regardin the reoair process than LTE Cx was happy with the update and she is living in aborad and iwll plan once she is India."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Payment Reversal / General Refund",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "customer requested same-day delivery within 30 to 40 minutes as she would be unavailable for the following week. During the interaction, the JC was overbearing and spoke over the customer. As a tenured agent, the JC needs to demonstrate better active listening, adapt to the customer's needs, and maintain a polished, professional tone"
+    "comment": "Customer's payment failed; the JC checked and informed that the order would be cancelled and could be reordered, however, the JC overpowered the customer , it was found in 2 instances on diff calls"
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "do not interrupt or over power cx"
+   },
+   {
+    "query": "Document required",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer tried placing an order for an earring, which failed; when attempting to reorder later, the amount had increased, and the JC explained this was due to a barcode change and assisted the customer accordingly. lack of empathy"
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx order was delayed so cx wanted update delivery J C explined well to the cx"
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer requested a delivery status update and the JC aimed to get the order delivered soon, but the JC must avoid a sarcastic tone with the customer do not over power"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to understand the cx query made the cx repet the query."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "[number removed]"
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    1,
+    3,
+    4,
+    18,
+    19,
+    20,
+    22,
+    23
+   ],
+   "etq": [
+    2,
+    4
+   ],
+   "prob": [
+    3
+   ],
+   "sol": [
+    2,
+    3
+   ],
+   "fu": [],
+   "tag": [
+    4
+   ]
+  }
+ },
+ "umraf": {
+  "name": "Umra_F",
+  "initials": "UF",
+  "color": "#0f766e",
+  "cq": 87,
+  "audits": 25,
+  "ncf": 0,
+  "totalErrors": 21,
+  "params": {
+   "ss": 8,
+   "etq": 3,
+   "prob": 3,
+   "sol": 5,
+   "fu": 1,
+   "tag": 1
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 8 of 25 audits: tone not inviting (3), monotonous delivery (2), missed empathy (1). Keep the tone warm and polite, and avoid short or blunt replies, especially when the customer is upset."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 5 of 25 audits: ownership missing on resolution (2), incomplete information (2). Give complete information, such as our in house certification details, and check order details yourself instead of asking the customer."
+   },
+   {
+    "cat": "etq",
+    "label": "Etiquette",
+    "text": "Flagged in 3 of 25 audits: preferred language not used (2), further assistance not offered (1), CSAT not pitched (1). Speak in Hindi when the customer does, and always close with further assistance and the CSAT pitch."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised an 15 days MB due to the size issue with the product. , Retention tried but Cx needs refund only . TAT for the refund informed ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to delay in delivery Cx wish to have the Order cancelled and process the refund to PB . Order no needs to be confirmed by JC and not to ask the Cx . Cx already said that Cx needs the amount to profile . One Order cancelled and amoumt added to profile and 2nd Order RTO raised."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 40,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order and the same is not delivered and not received the refund . Order is marked RTO and process informed and TAT informed . Cx was irate due to the delay in refund . JC was suppose to check with the Logistics team ad SR raise for the refund . BOD. Pick up confirmation not provided yet and needs to be checked with Logistics . Need more apology on call and tone needs to be wprked on ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was irate due to the return of the product and CX is in the store . There CE was raised and its showing some error and JC spoken to the Cx and informed the Store team to have the same re raised and Cx was looking for refund for the same ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to price drop the Cx wish to have the Order cancelled and she is will be placing an New Order . RTO informed . Need a little more poite on call Internal process like RTO needs to be avoided . Cx said that she will think and call us back . JC needs to inform the complete process a little clearly."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Return issue and Cx has visited the store for the same , JC made the Cx to repeat the issue . JC informed to raised an CE and have the pick up done . JC informed the details but needs to informed the Cx that the Store will received the receive the product for 15 days MB and refund will be processed and TAT missed to inform . Sounded sleeply on call ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund is getting delayed and Cx need sthe refund to be processed asap and its an EMERGENCY and JC checked ad informed the TAT for the same . Tagging needs to be done in REFUN D/ OTHERS not in 15 days MB ."
+   },
+   {
+    "query": "Repair Quality / Process Issue",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Repait Charges related and Cx is having issue with the product weight post weight . jC informed the details . JC needs to inform the depreciation of the product and during repair also the wastage will be there on the product ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to have the product returned and reason for the return needs to be checked and Retention needs to be done even more better . Need empathy on call ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to have the Order returned and needs to know the update . Quality issue SHAYA Product . Retention tried but Cx needs MB only . KF raised for pick up .Tecj issue the pick up KF is not able to raise and JC informed that she will raise the same ad will call back with in 24hrs ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call avoid interupption. (was not intentional hence BOD)"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order ID is F5 not 45. Avoid these basic markdowns. Good work on the rest. Ensure you follow up once delivered."
+   },
+   {
+    "query": "Delivery related",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "allow the cx to finish let the cx went out"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "EDD delay"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good Job"
+   },
+   {
+    "query": "Delivery related",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Delivery related",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx had query abt the HUID, should have given polished info for CL we do inhouse certifacatae for diamonds etc"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer asked about LTE value, what happens if not purchased, and whether a refund applies; clear, polished information wasn't shared, call closing was incomplete, and the call did not go well"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted an exchange due to high making charges; should have explained clearly that exchanging allows getting the making charges back to place an order for a lower-making-charge product, while addressing AOI: Clearer, more polished explanation of exchange/making-charge benefits, active call engagement, and preferred language communication."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Be active on the call without making the customer seek a response, and communicate in Hindi when the customer speaks in Hindi"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer accidentally placed an order while checking offers online; the JC noted it would be auto-cancelled because payment wasn't processed Same was communicated to cx."
+   },
+   {
+    "query": "Credit Balance",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "probe to understand the cx issue & then provide solution as incorrect info will irate the cx more."
    }
   ],
   "paramCaseMap": {
@@ -2124,29 +2821,764 @@ const AGENTS = {
     2,
     4,
     5,
+    15,
+    20,
+    21,
+    22,
+    24
+   ],
+   "etq": [
+    20,
+    21,
+    22
+   ],
+   "prob": [
+    4,
+    8,
+    24
+   ],
+   "sol": [
+    1,
+    2,
+    8,
+    18,
+    19
+   ],
+   "fu": [
+    2
+   ],
+   "tag": [
+    6
+   ]
+  }
+ },
+ "shazunnisas": {
+  "name": "Shazunnisa_S",
+  "initials": "SS",
+  "color": "#0369a1",
+  "cq": 81,
+  "audits": 22,
+  "ncf": 0,
+  "totalErrors": 26,
+  "params": {
+   "ss": 10,
+   "etq": 3,
+   "prob": 5,
+   "sol": 8,
+   "fu": 0,
+   "tag": 0
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 10 of 22 audits: missed empathy (5), tone not inviting (3), grammar or addressing errors (2). Keep communication clear and polished, avoid slang, and apologise when we caused the delay."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 8 of 22 audits: missed retention (3), ownership missing on resolution (2), incorrect information (2). Look for a real solution before saying no to a refund, and try retention on every cancellation and return."
+   },
+   {
+    "cat": "prob",
+    "label": "Probing",
+    "text": "Flagged in 5 of 22 audits: lack of probing (5). Check what is already updated before asking. In one case bank details were asked for after the refund was completed."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 67,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is irate and needs the call to be transfered to SENIOR . JC infomed to Sadiq to call the Cx but the Cx called back to IB and Mr. Theja spoke with the Cx.."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order for 9 KT and now the CX wish to go with some other product and its an Store Order . Cx wish to go with 14 KT product . HC informed the details and arranged an call back from store for Cancellation of 9 KT Order ad placing the New Order."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to have the Order returned and JC needs to check for the return reason . JC checked for the exchange. Since exchange amount has been used the same cant be refunded as informed by JC but the refund has been processed . Long hold to be avoided . Refund done since BOD."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 94,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx Order is not delivered and its marked as Cx phone no was not reachable and not able to deliver. Order delivered on the same day. Anniversary wishes needs to be done but missed ."
+   },
+   {
+    "query": "Digi Gold Sell-back (Withdrawal)",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has sold the E GOLD and the same is not credited to his Bank Account , TC was converedted to EGOLD . TAT informed by the JC - 72 hrs ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to have the Order cancelled and refund raised . Cx was asking for the profile balance usage in Stores and JC informed the details but need more retention effort on call and TAT for the CC refund will be 10-12 Bank Working days and the same will be visible in Next CC bill of the Cx ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wish to have the Order cancelled due to delay in delivery . Internal process like \"RTO\" needs to be avoided and need to check for the reason for the cancellation and no Retention effort on call . Cx said that she is planning for SV . JC needs to be a littile more avtive on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 56,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised an return for the product and the same is not happening . TP details informed and Store has rejected the store drop since teh date has been crossed . Need to check for the Retention . New KF has been raised . No Apology on call and Retention needs to be checked and CSAT can been pitched but missed . BOD."
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has the issue with the pick up of the Order and and exchange Order has been placed and Cx is yet to pay the balance amount and cx needs the Payment like but the Old Order is not yet picked up . JC was suppose to make the arrangement for the pick up but instead she has raised the call back from Per Sale for the balance payment. BOD ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has some issue with the product and needs replacement or MB for the Order. Repair and replacement details informed and JC promised an call back to the CX with an update . No apology / empathy on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good work, shared ARN but asked if bank details are updated. It was already updated hence the ARN got generated. Slight incorrect info."
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "delivery related"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer was confused due to a pending gift-card refund; the agent checked on it and updated the customer, which resolved the issue."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Price match was completed on the customer's previous order, so they requested that the excess amount added to their profile balance be transferred back to the source. irrelevent probing if the cx want to purchase or not"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "All info shared"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Missed the call opening; work on phrasing so responses are clear and accurate."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer received a 22kt item instead of the 24kt product ordered, causing high frustration and urgency for a resolution; keep tone and manner more inviting for queries."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Focus on keeping your tone and communication clear, polished, and well-structured. this was more question & answer."
+   },
+   {
+    "query": "Tresure chest / POP",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's order was not processed due to a sync issue and lacked confirmation; the JC informed the customer it was processed and would arrive soon. avoid slang."
+   },
+   {
+    "query": "Tresure chest / POP",
+    "score": 85,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Communicate in Hindi and avoid other slang while speaking with the customer; the products involved were anklets and katori, which were mispronounced . AOI: Speaking in Hindi without slang and pronouncing product names accurately."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer had a ring size issue, exchanged it for a smaller size that also didn't fit, and called for help/a refund; the JC said a refund wasn't possible and suggested future repair, which wasn't the right solution—the JC should have checked for a better option AOI: Listening/understanding skills and exploring better resolution options rather than defaulting to future repair."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    2,
     6,
     7,
     8,
     9,
-    10,
-    11
+    16,
+    18,
+    19,
+    20,
+    21
    ],
    "etq": [
-    7
+    3,
+    7,
+    20
    ],
    "prob": [
-    0,
-    2
+    2,
+    6,
+    8,
+    11,
+    14
    ],
    "sol": [
+    0,
+    2,
+    5,
     6,
-    9
+    7,
+    8,
+    11,
+    21
+   ],
+   "fu": [],
+   "tag": []
+  }
+ },
+ "asrarahmedp": {
+  "name": "Asrarahmed_P",
+  "initials": "AP",
+  "color": "#ea580c",
+  "cq": 81,
+  "audits": 25,
+  "ncf": 1,
+  "totalErrors": 23,
+  "params": {
+   "ss": 14,
+   "etq": 2,
+   "prob": 2,
+   "sol": 4,
+   "fu": 0,
+   "tag": 1
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 14 of 25 audits: missed empathy (6), tone not inviting (5), missing positive or ownership phrases (3). Use warmer phrases, especially when the customer talks about quality or delay, and avoid sounding abrupt."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 4 of 25 audits: unnecessary redirection (1), incorrect information (1), ownership missing on resolution (1). This includes the NCF: a customer who only wanted a phone number changed was guided to cancel. RTO and redispatch to the correct details was the right option."
+   },
+   {
+    "cat": "etq",
+    "label": "Etiquette",
+    "text": "Flagged in 2 of 25 audits: rushed closure (1), preferred language not used (1). Let the customer finish before you move to closing."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that he has updated the Phone no wrongly for the Order and he wants the same to corrected . JC informed that same cant bene done but we can have the Order delivered via ID Proof and Cx was okay with the same ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order cancelled sue to price change and needs the refund . Cx is looking for New Order placement and JC informed the TAT for the refund since its an CC payment . New Order placed ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed the Order in the wrong address and now the Cx wants to have the Order cancelled , JC informed teh same is connected ad asked the to rejcet the Order delivery so that the same can been delivered back to us and we can or Cx can place a New order and the same will be delivered. Cx agreed ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that the product is not fitting her and wish to have the same retrurned and its very small. Retention tried and Cx said that she will plan for the purchase later with the store . TAT informed for the pick up . Pick up done and refund completed ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx Order was suppose to delivered and the same was delayed and now its showing as cancelled Cx said tha she has not raised the cancellation for the same and worrired since she needs to carry the product with her since she is travelling . Due to the product quality issue the same was cancelled and we need to place a New order , Cx is irate bec of the same . Cx wants to go with the same product by placing an New Order ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the Order delivery update . # V3D56B98 Order was delivered . Cx was looking for the delivery asap and she was irate . Need to owe empathy for the delay happened ."
+   },
+   {
+    "query": "Shaya Product Quality Issue",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to the issue with the Product and now Cx needs to have the refund for the same where as the JC suggested for replacement and policies informed by the JC. Cx was irate and infomeed that she was aborad . CS meil shared as asked by the Cx . Need more apology on call ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx wants to know the Order pick up and New Order delivery status and JC checked nd informed the details . JC checked nd informed the Cx that the pick u8p for the Cx Location is not possible since the pic code is not servicable and Cx needs to courier us the product to us via himself . Order has been delivered via SPEED POST . Need apology on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to the Quality issue of the Product Cx is facing issue and not able to return the product . Pick is getting cancelled . Store drop details . Cx said that the quality of the product is very poor and looks like an local product . Need apology on call and empathy missed ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has cancelled an Order due to delay in delivery and Cx wish to have to place a New Order by using the amount from Profile Balance . New Order placed . Tagging Missed . Need to owe an basic apology sincex CX cancelled the Order due to delay in delivery."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 0,
+    "ncf": true,
+    "date": "Call",
+    "comment": "Cx just wanted to update number - No need to cancel the order, RTO and redispatch can be done to the right address and contact details."
+   },
+   {
+    "query": "Random Audit",
+    "score": 83,
+    "ncf": false,
+    "date": "Call",
+    "comment": "need to work on markdowns given."
+   },
+   {
+    "query": "Random Audit",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "need to work on markdowns given."
+   },
+   {
+    "query": "Random Audit",
+    "score": 56,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Keep the mic away, breathing noise is affecting the call."
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx had payment issue, He thinks that he was charged twice for the same AMT"
+   },
+   {
+    "query": "GWD (Gold Weight Difference) Refund",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "GWD was explined to cx"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to be cousious what we speak to cx"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to work on tone & manner was too upfront or cut to cut, Use warmer phrasing,"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "due to delay in delivery cx wanted to cancel the order ...... cx needs to cancel the order. JC tone was not cx centric"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "positive words &ownership statement"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Well assisted"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "lack of positive phrases / ownership statement"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted to cancel an order; since it was already in transit, cancellation wasn't possible and the JC informed them about the 15-day MB. However, the JC missed communicating in the preferred language and showed a lack of/irrelevant probing. AOI: Communicating in the customer's preferred language and effective probing. Failed to inform the MB process & TAT to cx."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 56,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer requested RTO/return on a delivered order; the JC assisted with reverse pickup, but missed communicating in the customer's preferred language and should have probed for the reason and pitched an exchange. AOI: Communicating in the customer's preferred language, probing for the return reason, and pitching an exchange."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    0,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22
+   ],
+   "etq": [
+    14,
+    24
+   ],
+   "prob": [
+    14,
+    24
+   ],
+   "sol": [
+    11,
+    14,
+    23,
+    24
    ],
    "fu": [],
    "tag": [
+    9
+   ]
+  }
+ },
+ "shameems": {
+  "name": "Shameem_S",
+  "initials": "SS",
+  "color": "#a16207",
+  "cq": 81,
+  "audits": 25,
+  "ncf": 1,
+  "totalErrors": 25,
+  "params": {
+   "ss": 7,
+   "etq": 4,
+   "prob": 2,
+   "sol": 5,
+   "fu": 2,
+   "tag": 5
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 7 of 25 audits: missed empathy (4), dead air (1), tone not inviting (1). Acknowledge the inconvenience and apologise in your first line, before giving the status or process."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 5 of 25 audits: ownership missing on resolution (4), missed retention (1). Own repair status calls until the customer has an update, instead of leaving them to call back."
+   },
+   {
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 5 of 25 audits: tagging missed or wrap timeout (3), incorrect request in Bridge (1), incorrect disposition (1). Tag every call before the wrap time ends, and pick the disposition that matches the query."
+   },
+   {
+    "cat": "etq",
+    "label": "Etiquette",
+    "text": "Flagged in 4 of 25 audits: CSAT not pitched (4). CSAT was missed on all 4 of these calls, and one was given as an NCF. Pitch CSAT on every conversation, without exception."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the Order delivery details and the same is getting delayed. SHAYA Product . Order delivery TAT informed ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 60,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was having issue with the Order delivery post repair and the call was disconnceted and JC was calle dthe Cx back but no response and Cx called us back and spoken with Shaikh . JC needs to be a active and cal the Cx immediately. Cx was irate since the call was discnnected nd the issue is not getting resolved ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order delivery update and the same is getting delayed . Dead Air to be avoided on call ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the update on the repair product and Cx said that she is not getting any update on the same. JC rasied an call back and its laready informed that details or an short note to be mentioned in SMS if the call is not anaswered . Need empthy on call and for the mess happened ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 0,
+    "ncf": true,
+    "date": "Call",
+    "comment": "Order dellivery status and JC checked and informed the update to the CX . CSAT Missed on call ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Repair Status call , dead air needs to be avoided and JC informed the TAT for redispatch post repair . ETA is 1 week but there is not update in One View regarding the dispatch and C SAT Missed on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed Pick up call and Cx needs the pick up to be done asap and JC checked and details shared . Need to seek apology for the delay in TP delivering ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has given an product for repair and needs to know the status and he is not receiving the update on the repair . JC needs to check the details in One View and probe accordingly . JC said that she will inform the store team to get the pick up raised and get the repair done asap . Need valid probing and apology on call ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that she has placed and Cancelled the Order but the same has been shipped and JC checked and raised an return for the same . RTO Raised and TAT for refund informed . CSAT Missed , BOD. No Retention feffort ound on call ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the repair status . Order was done with repair and the dispatch is getting delayed and JC raised an SR for the same but missed to raise the same . Need empathy on call ."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good call"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Refund delay, incorrect method selected by previous agent"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx wanted to excghange how ever the store collected full payment. later the payment was incomplete for cx"
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed to transfer IVR"
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "No comment added by the auditor."
+   },
+   {
+    "query": "Delivery related",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer was highly upset about a delayed order; the JC checked and confirmed delivery by the 5th, leaving the customer satisfied. AOI: None noted—clear status check and delivery confirmation resolved the concern smooth taging was incorrect shold have marked deliver status"
+   },
+   {
+    "query": "Delivery related",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx received defective product & later multiple order was canceled so cx was irate as she was facing delay from 2 months.JC Need to be more frindly while communicating things."
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx received defective product & later multiple order was canceled so cx was irate as she was facing delay from 2 months.JC Need to be more frindly while communicating things."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    2,
     3,
+    6,
+    7,
+    9,
+    23,
+    24
+   ],
+   "etq": [
+    4,
+    5,
+    8,
+    20
+   ],
+   "prob": [
     5,
     7
+   ],
+   "sol": [
+    1,
+    3,
+    4,
+    5,
+    8
+   ],
+   "fu": [
+    1,
+    3
+   ],
+   "tag": [
+    19,
+    20,
+    21,
+    22,
+    23
    ]
   }
  },
@@ -2154,33 +3586,281 @@ const AGENTS = {
   "name": "Noorjahan_R",
   "initials": "NR",
   "color": "#15803d",
-  "cq": 52,
-  "audits": 12,
-  "ncf": 2,
-  "totalErrors": 24,
+  "cq": 79,
+  "audits": 25,
+  "ncf": 1,
+  "totalErrors": 25,
   "params": {
-   "ss": 7,
-   "etq": 2,
-   "prob": 5,
+   "ss": 14,
+   "etq": 0,
+   "prob": 0,
    "sol": 6,
-   "fu": 0,
-   "tag": 4
+   "fu": 3,
+   "tag": 2
   },
   "aois": [
    {
-    "cat": "sol",
-    "label": "Solution & Rec. · NCF",
-    "text": "2 NCFs this month (Order Tracking / Status, Return Initiation / Request). This month's Inbound NCFs were incorrect process information on Shaya repairs and store-order moneyback, and argumentative handling of an irate customer. Confirm the SOP before committing, and let the customer vent and acknowledge before you explain."
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 14 of 25 audits: tone not inviting (5), missing positive or ownership phrases (4), missed empathy (3). Sound more assuring and less scripted. Use ownership lines so the customer does not feel it is not our problem."
    },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 6 of 25 audits: ownership missing on resolution (3), missed retention (1), incomplete information (1). This includes the NCF: the customer asked for a senior callback, and the call was neither transferred nor a callback arranged. Arrange it before the call ends."
+   },
+   {
+    "cat": "fu",
+    "label": "Follow Up",
+    "text": "Flagged in 3 of 25 audits: promised message not sent (1), follow up not done (1). Call back when a call drops, and make sure any callback you promise actually happens."
+   }
+  ],
+  "cases": [
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Delay in Order delivery and Cx is worried due to the same and she needs the Order delivery asap . Need apology for the mess happned . MTO Product and SR Needs to b e raised Request a Service >> Service Support >> Order status not in forward delivery . JC informed the same will be done , later JC followed up and Barcode assigned and Order is gettin dispatched."
+   },
+   {
+    "query": "GWD (Gold Weight Difference) Refund",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has reedemed the E GOLD but he has not received the refund yet . Unnecessary call hold needs to be avoided . JC informed the details how Cx can sell the DG ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Over all a fine call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Return pick up is not done and CX is irate on the same . Cx was calling repeately since the pick is nt done and she is not getting any calls for the pick up . Apology for the delay in pick up needs to be there."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 0,
+    "ncf": true,
+    "date": "Call",
+    "comment": "Order status call . JC was not abe to understand the Cx query and Cx was asking for the Senior call back where as the call was not transfered or call back arranged ."
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has placed an Order with wrong KT and she wants the Order to be cancelled and proceed with the refund . Call was discooncted and JC called the Cx back but NR / SMS shared."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Failed Pick up call and Cx needs the pick up to be done asap and JC checked and details shared . Need to seek apology for the delay in TP delivering ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 71,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order was not received by the Cx and amount has been added to CL Profile balance and Cx needs the same to source. JC informed that she will make sure the refund will be processed to the store account. JC needs to owe empathy for the mess happened and need to empathy on call and a little polite too ."
+   },
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order delivery issue . # EZCHNHO6260I-AM Order is OFD and its an Gift for some one . Cx was looking for Store Pick but the process needs to be more clear and no commitment on delivery needs to be given before the Order EDD. BOD."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 70,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has raised for return but the same was cancelled and Cx wish to return the product but the same is not getting picked up . Cx was fine in dropping to the store and she is fine in travelling JC was checking the details but call was disconnected and JC called back but missed to share SMS . Need apology on call ."
+   },
+   {
+    "query": "Random Audit",
+    "score": 30,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Should tag the call, no senior callback found on oneview despite affirming the customer call will be arranged in 5 minutes."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "good"
+   },
+   {
+    "query": "Random Audit",
+    "score": 83,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Please work on the markdowns"
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Please work on the markdowns, good improvement in softskills on this call."
+   },
+   {
+    "query": "Random Audit",
+    "score": 67,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Please work on the markdowns"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 100,
+    "ncf": false,
+    "date": "Whatsapp",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Keep information crisp and clear for the customer, and include ownership statements on calls."
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Keep information crisp and clear for the customer, and include ownership statements on calls."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted to cancel the online order—after finding the same design, wanting the amount transferred to the wallet, and facing a delay due to a making offer—and preferred to collect the item from the store instead."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "The product was delayed due to a product mismatch, leaving the customer very upset"
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's reverse pickup was not completed and the money-back request had not been cancelled; since the customer was considering an exchange, the JC needs to use more positive and customer-centric language during the interaction"
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx was alredy wanting to place order hence wanted the QC confirmation soon."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose the lead & monotonus tone sounded not my problem type on the call. need to work on tone & manner as feedback shared need to be mpore assuring. no tickets not any inicitive done."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose the lead & monotonus tone sounded not my problem type on the call. need to work on tone & manner as feedback shared need to be mpore assuring."
+   },
+   {
+    "query": "Reverse pick up / delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Reverse pickup failed due to an address issue, and JC arranged a new reverse pickup. Missed sharing the refund turnaround time"
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    12,
+    14,
+    16,
+    17,
+    20,
+    21,
+    22,
+    23
+   ],
+   "etq": [],
+   "prob": [],
+   "sol": [
+    4,
+    8,
+    9,
+    20,
+    22,
+    24
+   ],
+   "fu": [
+    4,
+    9,
+    10
+   ],
+   "tag": [
+    10,
+    13
+   ]
+  }
+ },
+ "adeebh": {
+  "name": "Adeeb_H",
+  "initials": "AH",
+  "color": "#9333ea",
+  "cq": 77,
+  "audits": 25,
+  "ncf": 2,
+  "totalErrors": 31,
+  "params": {
+   "ss": 16,
+   "etq": 1,
+   "prob": 1,
+   "sol": 5,
+   "fu": 1,
+   "tag": 7
+  },
+  "aois": [
    {
     "cat": "ss",
     "label": "Soft Skills",
-    "text": "Long dead air flagged in 5 of 12 audits, for example on the General Policy Query case (Call). Avoid long silences. If you are checking something, tell the customer what you are doing and keep them engaged so they never have to ask whether you are still there."
+    "text": "Flagged in 16 of 25 audits: missed empathy (11), missing positive or ownership phrases (5), tone not inviting (3). This includes one NCF, where the customer was kept on a long hold, interrupted and not called back. Empathy was missed on 11 calls, so start every complaint with an apology."
    },
    {
-    "cat": "prob",
-    "label": "Probing",
-    "text": "Irrelevant or insufficient probing flagged in 5 of 12 audits, for example on the Order Tracking / Status case (Call). Probe with purpose: ask the questions that confirm the order, the exact concern and what the customer expects before giving a resolution."
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 7 of 25 audits: tagging missed or wrap timeout (7). Tag every call before the wrap time ends."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 5 of 25 audits: incomplete information (3), ownership missing on resolution (1), not aware of latest update (1). This includes the second NCF: money back was raised on an exchange order and the refund timeline shared was wrong. Confirm the order type before raising any exception."
    }
   ],
   "cases": [
@@ -2189,121 +3869,447 @@ const AGENTS = {
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx has placed an Order # EZCHNVRM1D95G-JM and its an HIGH Value Order the same is hot getting delivered and Cx is irate due to the delay . Cx asked that where is the product is getting manufactured JC was not able to answer the same . JC was suppose to raise an emaul of check with the buying team for the faster delivery but informed that she will inform the store team to check on the sme lack of ownership . Interption needs to be avoided on call . QC for the Order has been rejected on 30th Sep JC missed to check and inform the Cx that Order will be delivered on 7th Oct ."
+    "comment": "Cx has not received the delivery of the Order but the same has been marked delivered to the store where as the CX has update the address for the delivery is his residence address . No apology or empathy on call ."
+   },
+   {
+    "query": "Return Initiation / Request",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx is not able to raise the return for 15 days MB , Due to size issue and Retention tried but Cx reufnd only , TAT for the pick up and refund needs to be informed missed."
    },
    {
     "query": "Order Tracking / Status",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know the delivery status and the same has not been dispatched yet and Cx was irate on the same and Cx needs the delivery asap . JC informed the TAT for delivery ."
+   },
+   {
+    "query": "Refund Status / Delay",
     "score": 0,
     "ncf": true,
     "date": "Call",
-    "comment": "Cx wants to know regarding the SHAYA repair and JC informed that she can check with the Store team . JC informed to check with the store team and No shared the no of teh store and infprmed JC name . Where as the Store team wont be having any update on the SHAYA repair . JC need to be aware of the Process"
+    "comment": "Due to non availability CX needs the Order to be cancelled and its an Exchange Order and the same is an exchange Order and Cx wish to exchange an place an New Order . JC said no forst and later checked for CE and approved and informed that product will be marked RTO and will with in 24 hrs the refund will be added to Cx profile , TAT was wrongly shared . Internal terms needs to avoided. CE has been raised for MB not for exchange where as the MB cant been done ."
    },
    {
     "query": "General Policy Query",
-    "score": 33,
+    "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx is not able to pay for TC installment and needs assistance . CX was suppose to chceck and if not able to find the details needs to check with the Cx for the phone no or email id used on enrolling TC , Lack of ptobing and no pology or empathy on call since Cx is not able to make the Payment and JC informed the CX to refresh the app or login again and Cx was not able to understand the same call was disconnected . JC called the CX again but no response , SMS misses to share."
+    "comment": "Cx wants to know whether she can make the purchase using the profile balance and make the purchase from the store . JC informed the details . Tagging Missed."
    },
    {
-    "query": "Lifetime Buyback (LTB)",
+    "query": "Return Initiation / Request",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Cx wants to know regarding the LTE & LTB Value details and post that he will placing the Order . JC informed the details the process of LTE & LTB but the same needs to be a explianed more clearly . Cx question is that if he wish to sell his product post 6 Months of purchase the same can been done and JC informed the process but misse dto inform the Caluculations . Tagging Missed ."
-   },
-   {
-    "query": "General Policy Query",
-    "score": 63,
-    "ncf": false,
-    "date": "Call",
-    "comment": "cx wanted to know update about the CTC policy. cx alredy informed she have placed the order however the jC made the cx repet the info, Also not aware about the CTC policy. Call was not placed on hold while checking the info. Need significent improvement"
-   },
-   {
-    "query": "Return Initiation / Request",
-    "score": 0,
-    "ncf": true,
-    "date": "Call",
-    "comment": "Retention\nproduct was not suting cx so she wanted to return the product, Cx wanted to return MB JC gave incorrect info of store order moneyback. NCF given for Incorrect info."
+    "comment": "Cx has raised an return for this Order and the same is not getting picked up and Cx said that once she receives the amount she will be visiting the store and will make the purchase . JC needs to check with the CX on the Store drop and missed to check the reason for the return and Retention needs to be tried . Need more paology on call for the delay happened."
    },
    {
     "query": "Shaya Order Status / Tracking",
-    "score": 50,
+    "score": 80,
     "ncf": false,
     "date": "Call",
-    "comment": "customer was irate as the color of her Shaya mangalsutra had worn off. The JC interrupted the customer while she was explaining the issue, which escalated her frustration further. The agent jumped straight to a solution without active listening or acknowledging the customer's pain point. do not ask cx for the actual product image stating we do not have the actual product.\nAreas for Improvement: Active listening (allowing the customer to complete their statement) and demonstrating empathy before offering solutions."
+    "comment": "Cx has placed an Order and the same was cancelled due to QC issue (SHAYA) and Cx was looking for the same SKU nd JC informed that teh same SKU is not available right now and the Cx wants to have the Order placed . JC informed that he will check and call back and later JC informed the Order will be placed and Informed Cx too . Need mnore pology bec Cx was not happy with last exp and Tagging Missed."
    },
    {
     "query": "Order Tracking / Status",
-    "score": 44,
+    "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "Customer reported that the customized bracelet was received without the requested engraving. Instead of arranging a reverse pickup to send the item back to the factory for correction, the JC unnecessarily redirected the customer to a physical store for an exchange/resolution. incorrect disposition selected"
+    "comment": "Cx needs to know the Order details , JC informed that due to delay in transt the Order is getting delayed and will have the same delivered soon . Need apology on call for the delay in delivery happening ."
    },
    {
     "query": "Return Initiation / Request",
-    "score": 69,
+    "score": 88,
     "ncf": false,
     "date": "Call",
-    "comment": "Customer requested a return as the pendant size was smaller than expected. The JC made the customer repeat the return reason, did not converse in the customer’s preferred language, and left long dead air instead of placing the call on hold while checking information. Tone needs to be more refined and professional.\nActive listening (avoiding repetition), preferred language communication, hold etiquette, and professional tone polish"
+    "comment": "Cx need MB nd JC tried for Retention but Cx needs refund only and pick up raised and TAT informed . Call was transfered to CSAT post informing the Cx ."
    },
    {
-    "query": "Return Initiation / Request",
-    "score": 50,
+    "query": "Points / Loyalty Redemption (Xclusive / Encircle)",
+    "score": 63,
     "ncf": false,
     "date": "Call",
-    "comment": "Retention\nCustomer reported that the ordered chain was too small and requested a return. The JC interrupted the customer mid-conversation and missed asking probing questions to gather clearer details about the sizing issue. On a positive note, the agent successfully retained the customer.\n\nAreas for Improvement: Cx had to seek response, Active listening (avoiding interruptions) and effective probing to gather complete information."
+    "comment": "Cx has issue with the Xclusive points for the purchased done from Store , Hold needs to be worked on and Dead air on call to be avoided . JC raised SR for the same and on going ."
+   },
+   {
+    "query": "Random Audit",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Good work"
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 63,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx purchased an order just 2 days ago, there's an engraving missing and finishing issues. Adeeb straight up went for repair resolutions, no empathy, no exchange pitched."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 83,
+    "ncf": false,
+    "date": "Call",
+    "comment": "When cx said product broke within 15 days, JC should apologise."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Adeeb should enhance the tone and manner. Refrain from saying \" how do i say\" and use positive phrases."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 0,
+    "ncf": true,
+    "date": "Call",
+    "comment": "cx wanted to clairfy the giftcard min purchase details. Failed to understand customer query, made the cx repeat the same info. interrupted the customer, please let them finish. Jc realised in the end to probe for store details, Jc informed the cx to visit the store and then call back, cx said aap baat karo fir mujhe bolo mai jaata hu. No callback found to the cx to notify this mistake."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to tag the lead"
+   },
+   {
+    "query": "General Policy Query",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "should have given the info that the cx will get the bill in the email he or she can collect it from there"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "all info shared"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "failed to dispose the lead"
+   },
+   {
+    "query": "Order Cancellation",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer wanted to cancel due to a revised discount/better offer; note that the audit reason is listed as Failed delivery, so verify the primary call context if needed. moneyback options should have been more clearer as cx had to ask if money will go to a/c or cl profile."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx wanted clarifications for the refunded amount"
+   },
+   {
+    "query": "Delivery related",
+    "score": 81,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Customer's delivery date was missed by logistics, and the customer wanted same-day delivery for gifting; a ticket was raised and the customer was assisted"
+   },
+   {
+    "query": "Credit Balance",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx order payment got failed JC informed the same was processed & the EDD will be same as per the timeline shared."
+   },
+   {
+    "query": "Credit Balance",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to work on positive phrases, & empathy was missing"
    },
    {
     "query": "Refund Status / Delay",
     "score": 75,
     "ncf": false,
     "date": "Call",
-    "comment": "Customer requested a return for their Shaya order due to no further requirement. The JC made the customer repeat previously shared information and maintained a monotonous tone throughout the interaction.Focus on active listening, seamless context handoff, and maintaining an engaging, empathetic tone, also cx had to seek response towards the end while checking or doing any back end task plase the call on hold informing the cx."
+    "comment": "Customer wanted the exchange amount refunded to the source account; the JC stated it was refunded to the customer even though it was still pending MB approval, leading to repeat calls over incorrect info. AOI: Verifying actual refund/approval status before updating the customer to prevent repeat calls."
+   }
+  ],
+  "paramCaseMap": {
+   "ss": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "etq": [
+    14
+   ],
+   "prob": [
+    3
+   ],
+   "sol": [
+    1,
+    3,
+    14,
+    19,
+    24
+   ],
+   "fu": [
+    14
+   ],
+   "tag": [
+    4,
+    6,
+    9,
+    11,
+    15,
+    18,
+    21
+   ]
+  }
+ },
+ "hudaa": {
+  "name": "Huda_A",
+  "initials": "HA",
+  "color": "#9333ea",
+  "cq": 69,
+  "audits": 20,
+  "ncf": 0,
+  "totalErrors": 37,
+  "params": {
+   "ss": 15,
+   "etq": 1,
+   "prob": 3,
+   "sol": 8,
+   "fu": 3,
+   "tag": 7
+  },
+  "aois": [
+   {
+    "cat": "ss",
+    "label": "Soft Skills",
+    "text": "Flagged in 15 of 20 audits: missed empathy (7), tone not inviting (5), missing positive or ownership phrases (1). Speak clearly and with confidence, and apologise first on delays and returns."
+   },
+   {
+    "cat": "sol",
+    "label": "Solution & Rec.",
+    "text": "Flagged in 8 of 20 audits: ownership missing on resolution (4), not aware of latest update (2), missed retention (1). Refresh your process knowledge on POP, gift cards and refunds, and raise the request yourself while the customer is on the line."
+   },
+   {
+    "cat": "tag",
+    "label": "Tagging",
+    "text": "Flagged in 7 of 20 audits: tagging missed or wrap timeout (7). Make tagging the last step of every call before the wrap time ends."
+   }
+  ],
+  "cases": [
+   {
+    "query": "General Policy Query",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that she has enrolled for 2 POPs by mistake and she needs to cancel the one that she has enrolled today . 21st Dec . JC informed he Cx that she will check and call back . Where as the JC was suppose to inform that once POP is enrolled the same cant been cancelled . Tagging Missed ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Order status is on 02nd Jan but the Cx needs the Order delivered on 28th Dec since its an Bday gift and Cx needs the delivery asap . It an MTO Order and the TAT for the Order dispatch will be 15 days and mostly Order cant be dispatched before that ."
    },
    {
     "query": "Return Initiation / Request",
-    "score": 94,
+    "score": 56,
     "ncf": false,
-    "date": "Whatsapp",
-    "comment": "Retention\n\ncustomer wanted to cancel her order due to selecting the wrong size. The JC pitched store credit/profile balance, but the customer requested a refund back to her credit card instead. The JC appropriately honored the request and raised the refund ticket"
+    "date": "Call",
+    "comment": "Cx wish to have the product returned and the TP delivered but the same has bene damaged by the Cx by mistake and needs to know what can been done . Cx was asking for the Video for the TP packing , Cx asked for the Store drop instead of the same JC was suppose to inform the same to the Cx . Rush on call to be avoided. No reason checked for the retutrn and no Retention effort on call ."
+   },
+   {
+    "query": "Repair Status / Logistics",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs the repair update on the Order # EZJPRMLN15C8K-JM and its getting delayed . JC checked and informed the TAT . Need apologise for the delayed happened and SR raised by JC . Repair has bene completed on 17th Dec. Tagging Missed."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know regarding the Order delivery status . SR raised and cx has received an fake update from the Courier Partner. Call was disconnected and JC called the Cx and informed the update and WA connectivity informed . Need to use more positive phrases on call ."
+   },
+   {
+    "query": "Shaya Order Status / Tracking",
+    "score": 38,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx said that post placing the Order the delivery date ha sbeen changed , SHAYA product . JC said that i possible will have the same delivered if not on the next day and no empathy and ownership on call and JC needs to work on rushing on call . Tagging Missed."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 80,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Due to the delay in delivery Cx was irate and Order was delivered on the same day evening . Need to owe empathy on call for the delay happened . Call back done by JC but missed by Cx and JC missed to share the SMS for with the reason for the call back ."
+   },
+   {
+    "query": "Order Tracking / Status",
+    "score": 60,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx needs to know the status of the Order delivery for the Gold Coin and JC checked and informed that the same will be delivered soon and informed that will call back but due to no response SMS was to be sent but missed to share . BOD. Order delivered on the same day.."
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 50,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Cx has the issue with the pick up of the Order and and exchange Order has been placed and Cx is yet to pay the balance amount and cx needs the Payment like but the Old Order is not yet picked up . JC was confused on the Order pick up with the Order delivery ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Product has been picked up but the refund has not beenm processed . Cx Bank Account has not added in the profile since the refund was not processed and informed to the Cx to added the same . Need apology for the delay happened ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Lead disposition and process knowledge. The lead was not disposed properly, indicating gaps in process familiarity that affected delivery confidence of the issue ."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to be crisp & clea,r Sounded feeble."
+   },
+   {
+    "query": "Random Audit",
+    "score": 88,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Need to be crisp & clea,r Sounded feeble."
+   },
+   {
+    "query": "Random Audit",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "tone & manner needs improvement also failed to dispose the lead"
+   },
+   {
+    "query": "15-Day Exchange",
+    "score": 40,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx exchanged one earring & the money was not credited to cx. JC connected cx for WA assistance & no proof was shared until 51 min in hang out."
+   },
+   {
+    "query": "General Policy Query",
+    "score": 38,
+    "ncf": false,
+    "date": "Call",
+    "comment": "probe to understand in the initial of the call what gift card is it, what is writtern it it Or ask for SS to assist cx accordingly also failed to dispose the call. did not sound confident on the call lack of process knowledge."
+   },
+   {
+    "query": "Refund Status / Delay",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Lack of empathy, conversations needs to be more polished,"
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "cx was not aware that Cx will not be able to buy 22 kt with CTC,"
+   },
+   {
+    "query": "Delivery related",
+    "score": 75,
+    "ncf": false,
+    "date": "Call",
+    "comment": "Dot say let me check if it is possible or not Insted just say I will check & update u"
+   },
+   {
+    "query": "Delivery related",
+    "score": 100,
+    "ncf": false,
+    "date": "Call",
+    "comment": "shaya order showed a revised DD for 23 dec, JC assisted the cx woith the assurance the order will be delivered by 5th"
    }
   ],
   "paramCaseMap": {
    "ss": [
     2,
     4,
+    5,
     6,
     7,
     8,
     9,
-    10
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
    ],
    "etq": [
-    5,
-    8
+    2
    ],
    "prob": [
-    0,
     1,
     2,
-    6,
-    9
+    8
    ],
    "sol": [
     1,
-    3,
-    4,
+    2,
     5,
     7,
-    9
+    8,
+    10,
+    14,
+    15
    ],
-   "fu": [],
+   "fu": [
+    6,
+    7,
+    14
+   ],
    "tag": [
+    0,
     1,
     3,
-    7,
-    11
+    5,
+    10,
+    13,
+    15
    ]
   }
  }
